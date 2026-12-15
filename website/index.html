@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creator — Thin-Structure 3D Reconstruction & Local Rod Refinement | Jierui Zhao</title>
+  <meta
+    name="description"
+    content="Recovering slender 3D structures missed by vision foundation models with high-resolution multi-view RGB edges, explicit safety abstention, and a non-destructive Blender 5.2 workbench."
+  />
+  <meta property="og:title" content="Creator — Thin-Structure 3D Reconstruction & Local Rod Refinement" />
+  <meta
+    property="og:description"
+    content="Interactive 3D benchmark viewer, downloadable Blender 5.2 add-on (v0.4.0), and anti-confirmation-bias research by Jierui Zhao."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jieruispace.com/" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Cpath d='M9 23L23 9' stroke='%2314b8a6' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='9' cy='23' r='3' fill='%235eead4'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%235eead4'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sticky Academic Topbar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">C</span>
+        <span>Creator</span>
+        <span class="brand-sub">Jierui Zhao · Research Showcase</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#essence">30s Essence</a>
+        <a href="#workbench">Live 3D Workbench</a>
+        <a href="#method">How It Works</a>
+        <a href="#findings">Honest Findings</a>
+        <a href="#try">Download &amp; Architecture</a>
+        <a href="#author">Author &amp; Systems</a>
+      </nav>
+      <div class="nav-actions">
+        <a
+          class="btn btn-sm btn-primary"
+          href="https://github.com/Pluto114/Creator/releases/download/v0.4.0/creator_recon-0.4.0.zip"
+        >
+          ⬇ Add-on v0.4.0 (69 KB)
+        </a>
+        <a
+          class="btn btn-sm btn-outline"
+          href="https://github.com/Pluto114/Creator"
+          target="_blank"
+          rel="noopener"
+        >
+          GitHub ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>3D Computer Vision · Multi-View Geometry · Interactive Graphics Systems</span>
+        </div>
+
+        <h1>
+          Recovering <span class="accent">Thin 3D Structures</span> That Modern Vision Foundation Models Miss or Fracture
+        </h1>
+
+        <p class="hero-lead">
+          Today’s neural 3D models reconstruct rooms and furniture well from photos, yet
+          <strong>1–3 pixel slender structures (chair legs, metal stands, wires) routinely vanish, break into fragments, or fuse with walls.</strong>
+          Creator recovers local 3D centerlines from calibrated high-resolution RGB edges—and enforces an
+          <strong>“abstain when unsure” safety gate</strong> that preserves the base model instead of hallucinating false rods.
+        </p>
+
+        <div class="author-bar">
+          <span class="author-name">
+            <a href="#author">Jierui Zhao</a>
+          </span>
+          <span class="author-sep">|</span>
+          <span>B.Eng. in Software Engineering, Xiamen University of Technology</span>
+          <span class="author-sep">|</span>
+          <a href="https://github.com/Pluto114" target="_blank" rel="noopener" class="mono">github.com/Pluto114</a>
+        </div>
+
+        <div class="hero-cta">
+          <a class="btn btn-dark" href="#workbench">
+            ▶ Try Live 3D Workbench in Browser
+          </a>
+          <a
+            class="btn btn-primary"
+            href="https://github.com/Pluto114/Creator/releases/download/v0.4.0/creator_recon-0.4.0.zip"
+          >
+            ⬇ Download Blender 5.2 Installer (.zip · No GPU Needed)
+          </a>
+          <a
+            class="btn btn-outline"
+            href="https://github.com/Pluto114/Creator"
+            target="_blank"
+            rel="noopener"
+          >
+            Source Code &amp; 150 Lab Reports ↗
+          </a>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat-card">
+            <div class="stat-value teal">48 / 48</div>
+            <div class="stat-label">Bit-identical output repeatability across independent 504-res runs</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">0 Fake Rods</div>
+            <div class="stat-label">Explicit abstention prevents hallucinations on ambiguous multi-rod geometry</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value teal">32 Scenes</div>
+            <div class="stat-label">SHA-256–frozen 3D benchmark comparisons inspectable live below &amp; in Blender</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">2,763 Tests</div>
+            <div class="stat-label">0 failures across 297 CI verification stages · 150 experiment reports &amp; 21 ADRs</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 30-Second Plain-English Essence -->
+    <section id="essence" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">01 · The Problem &amp; Core Insight in 30 Seconds</div>
+          <h2 class="section-title">Why Thin Structures Break 3D AI—and Why Naive Fixing Hallucinates</h2>
+          <p class="section-desc">
+            Designed so anyone—from a 3D vision researcher to a first-time visitor—can see the exact challenge and our design philosophy at a glance.
+          </p>
+        </div>
+
+        <div class="essence-grid">
+          <div class="essence-card">
+            <span class="essence-step problem">THE BLIND SPOT</span>
+            <h3>2-Pixel Rods Vanish in Low-Res Neural Depth</h3>
+            <p>
+              Foundation models like <em>Depth Anything 3</em> downsample input photos for global inference. A slender metal leg spanning only ~2 pixels loses depth support, splitting into broken 3D fragments or merging into the wall behind it.
+            </p>
+          </div>
+
+          <div class="essence-card">
+            <span class="essence-step solution">LOCAL RGB RECOVERY</span>
+            <h3>High-Res Multi-View Edges + Cylinder Screening</h3>
+            <p>
+              Instead of retraining a massive network, Creator goes back to the full-resolution RGB images across calibrated cameras, matches 2D edge bands across views, and filters them by physical 3D cylinder-contour consistency.
+            </p>
+          </div>
+
+          <div class="essence-card">
+            <span class="essence-step safety">KEY SCIENTIFIC DISCOVERY</span>
+            <h3>“Geometric Consistency ≠ Target Identity”</h3>
+            <p>
+              Counterexamples revealed that metallic highlights and repeating wall tiles can intersect across views into a mathematically self-consistent <em>fake</em> 3D line. Creator re-audits source bands and <strong>abstains whenever unsure</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-figure-frame">
+          <img
+            src="assets/hero-overview.png"
+            alt="Creator three-panel overview showing 2-pixel input rod, 15.8 mm fracture repair, and explicit safety abstention"
+          />
+          <div class="figure-caption">
+            <strong>Unmodified frozen coordinates</strong> from the pre-registered synthetic acceptance batch (<code>plantstand01</code> &amp; <code>coatstand01</code>, default <code>504</code> resolution, repeat 0). Every number and line segment is cryptographically bound to its source SHA-256 manifest.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Browser-Native 3D Workbench -->
+    <section id="workbench" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">02 · Live Browser-Native 3D Workbench (Zero Installation)</div>
+          <h2 class="section-title">Inspect All 32 Frozen 3D Benchmark Comparisons Right Here</h2>
+          <p class="section-desc">
+            Drag to orbit in 3D, scroll to zoom into millimeter-scale fractures, toggle <strong>Split Compare / Exact Overlay / Candidate / Control</strong>, and hover over the 5 calibrated camera views to inspect the ~2-pixel rods under a 6× pixel magnifier.
+          </p>
+        </div>
+
+        <div class="workbench-shell">
+          <!-- Top Story Presets + 32-Case Selector -->
+          <div class="wb-preset-bar">
+            <div class="wb-presets">
+              <button type="button" class="preset-btn active" data-preset="fracture">
+                1. Fracture Repair (15.8 mm Gap)
+              </button>
+              <button type="button" class="preset-btn" data-preset="abstain">
+                2. Safety Abstention (Coat Stand)
+              </button>
+              <button type="button" class="preset-btn" data-preset="honest_ransac">
+                3. Honest Native vs. RANSAC
+              </button>
+              <button type="button" class="preset-btn" data-preset="regression_756">
+                4. 756 Resolution Regression
+              </button>
+            </div>
+            <div class="wb-selector-wrap">
+              <label for="caseSelect">All 32 Cases:</label>
+              <select id="caseSelect" class="wb-select"></select>
+            </div>
+          </div>
+
+          <!-- Contextual Story Explanation Banner -->
+          <div class="wb-narrative-banner">
+            <div id="wbNarrativeText" class="wb-narrative-text"></div>
+            <span id="wbGateBadge" class="wb-badge pass">504 DEFAULT · PASSED FIXED BATCH</span>
+          </div>
+
+          <!-- Main Split: 3D Viewport Left + Multi-View RGB & Telemetry Right -->
+          <div class="wb-grid">
+            <div class="wb-viewport-col">
+              <div class="wb-toolbar">
+                <div class="mode-group" role="group" aria-label="Comparison display mode">
+                  <button type="button" class="mode-btn active" data-mode="split">Split Compare</button>
+                  <button type="button" class="mode-btn" data-mode="both">Overlay (Both)</button>
+                  <button type="button" class="mode-btn" data-mode="candidate">Candidate</button>
+                  <button type="button" class="mode-btn" data-mode="control">Control</button>
+                </div>
+                <div class="cam-actions">
+                  <button type="button" id="btnZoomGap" class="cam-btn highlight">
+                    Zoom to 15.8 mm Gap
+                  </button>
+                  <button type="button" id="btnFullView" class="cam-btn">
+                    Reset Full 3D Rod
+                  </button>
+                </div>
+              </div>
+
+              <div class="canvas-stage">
+                <canvas id="workbenchCanvas"></canvas>
+
+                <div id="abstentionOverlay" class="abstention-overlay">
+                  <strong>🛡️ Explicit Safety Abstention Triggered</strong>
+                  Multi-view identity across radial coat-stand arms is unresolved. Creator emits <strong>0 candidate segments</strong> rather than guessing—preventing false 3D geometry and safely retaining the base prediction in common readout.
+                </div>
+
+                <div class="viewport-legend">
+                  <span class="legend-item">
+                    <span class="legend-swatch" style="background: #2dd4bf"></span>
+                    <span>Creator Candidate</span>
+                  </span>
+                  <span class="legend-item">
+                    <span id="legendCtrlSwatch" class="legend-swatch" style="background: #cbd5e1"></span>
+                    <span id="legendCtrlLabel">Control (BASE)</span>
+                  </span>
+                  <span class="legend-item">
+                    <span class="legend-swatch" style="background: #f43f5e"></span>
+                    <span>Fracture Gap</span>
+                  </span>
+                </div>
+
+                <div class="viewport-hint">
+                  Left-drag: Orbit 360° · Scroll: Zoom · Shift-drag: Pan
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Inspector Column -->
+            <div class="wb-inspector-col">
+              <div class="inspector-block">
+                <div class="inspector-title-row">
+                  <span class="inspector-title">Calibrated Multi-View Input (5 Views)</span>
+                  <label class="toggle-label">
+                    <input type="checkbox" id="toggleMarks" checked />
+                    <span>Show 6 Target Clicks</span>
+                  </label>
+                </div>
+                <div class="rgb-stage-wrap">
+                  <canvas id="rgbCanvas"></canvas>
+                  <div id="rgbCaption" class="rgb-caption-overlay">plantstand01 / view_00</div>
+                </div>
+                <div id="viewThumbs" class="view-thumbs"></div>
+              </div>
+
+              <div class="inspector-block">
+                <div class="inspector-title-row">
+                  <span class="inspector-title">3D Geometry Telemetry &amp; SHA-256 Receipt</span>
+                </div>
+                <div class="telemetry-grid">
+                  <div class="tele-card">
+                    <div class="tele-label">Creator Candidate</div>
+                    <div id="teleCand" class="tele-val teal">1 seg (complete)</div>
+                  </div>
+                  <div class="tele-card">
+                    <div class="tele-label">Control Baseline</div>
+                    <div id="teleCtrl" class="tele-val">2 seg (2.100 m)</div>
+                  </div>
+                  <div class="tele-card">
+                    <div class="tele-label">Candidate 3D Span</div>
+                    <div id="teleLen" class="tele-val">2.117 m (2117 mm)</div>
+                  </div>
+                  <div class="tele-card">
+                    <div class="tele-label">Detected Fracture Gap</div>
+                    <div id="teleGap" class="tele-val">15.8 mm (BASE)</div>
+                  </div>
+                </div>
+                <div id="shaBox" class="sha-box"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works: 4-Stage Pipeline -->
+    <section id="method" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">03 · Methodology &amp; Algorithmic Pipeline</div>
+          <h2 class="section-title">How Creator Recovers Local Geometry Without Hallucinating</h2>
+          <p class="section-desc">
+            Every stage is modular, provenance-tracked, and explicitly tested against adversarial geometric counterexamples.
+          </p>
+        </div>
+
+        <div class="pipeline-grid">
+          <div class="pipe-card">
+            <div class="pipe-num">STAGE 01</div>
+            <h3>Metric Calibration &amp; 6 Minimal Clicks</h3>
+            <p>
+              Neural camera poses drift by centimeters—fatal for millimeter-wide rods. Known two-plane ArUco boards (with pre-split training &amp; validation markers) lock shared metric cameras, while 3 clicks on 2 views identify the target rod.
+            </p>
+            <div class="pipe-tag">fixture_calibration.py · p95 &lt; 2 px</div>
+          </div>
+
+          <div class="pipe-card">
+            <div class="pipe-num">STAGE 02</div>
+            <h3>Multi-View Association &amp; Cylinder Screen</h3>
+            <p>
+              High-resolution 2D edge bands are paired across fixed cameras (<em>all-assignment</em> → <em>fixed-point</em> → <em>joint raw association</em>) and screened for physical 3D cylinder-radius consistency across all supporting rays.
+            </p>
+            <div class="pipe-tag">rod_source_aware_pipeline.py</div>
+          </div>
+
+          <div class="pipe-card">
+            <div class="pipe-num">STAGE 03</div>
+            <h3>Source-Aware Safety Gate &amp; Abstention</h3>
+            <p>
+              Candidate 3D axes are projected back onto source image mark bands for quantized contradiction checks. Only verified seeds enter axis refinement; ambiguous or contradicted candidates abstain cleanly.
+            </p>
+            <div class="pipe-tag">unified_seed_axis.py · 0 false positives</div>
+          </div>
+
+          <div class="pipe-card">
+            <div class="pipe-num">STAGE 04</div>
+            <h3>Dual-Track Fair Readout &amp; Blender Host</h3>
+            <p>
+              Outputs are scored simultaneously on a representation-neutral voxel ruler (<code>BracketedOccupancyReadout</code>) and raw native segment metrics, then packaged as immutable bundles for Blender 5.2 comparison.
+            </p>
+            <div class="pipe-tag">bracketed_occupancy_readout.py</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest Scientific Findings -->
+    <section id="findings" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">04 · Evidence Before Claims</div>
+          <h2 class="section-title">Pre-Frozen Benchmark Results &amp; Transparent Limitations</h2>
+          <p class="section-desc">
+            All 294 method source files and thresholds were frozen via SHA-256 <em>before</em> generating unseen test scenes, with ground truth physically isolated from inference workers. Negative results and classical baseline wins are reported openly.
+          </p>
+        </div>
+
+        <div class="table-card">
+          <table class="findings-table">
+            <thead>
+              <tr>
+                <th>Evaluation Dimension</th>
+                <th>Verified Outcome</th>
+                <th>Honest Boundary &amp; Failure Analysis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bit-Exact Repeatability</td>
+                <td>
+                  <span class="pill pill-green">48 / 48 Identical</span>
+                  Two independent runs at locked <code>504</code> resolution produced byte-for-byte identical frozen geometry across all arms and readout scales (<code>0</code> errors).
+                </td>
+                <td>
+                  Byte identity applies to frozen geometric output fields; per-process runtime timestamps and worker logs naturally vary across executions.
+                </td>
+              </tr>
+              <tr>
+                <td>Local Fracture Closure</td>
+                <td>
+                  <span class="pill pill-green">Gap Bridged</span>
+                  Bridges the <code>15.8 mm</code> foundation-model leg fracture on unseen <em>Plant Stand</em> (<code>+0.0904</code> percentage points fine common recall, <code>100%</code> within-25 mm precision).
+                </td>
+                <td>
+                  Classical <strong>TLS / RANSAC</strong> baselines on the same candidate pool achieve the exact same common recall and remain 1-segment continuous in native space.
+                </td>
+              </tr>
+              <tr>
+                <td>Hallucination Safety</td>
+                <td>
+                  <span class="pill pill-green">0 Hallucinations</span>
+                  Detects multi-rod identity ambiguity on radially symmetric <em>Coat Stand</em> and abstains rather than inventing an unsupported 3D rod.
+                </td>
+                <td>
+                  Abstention yields an empty native output (<code>unresolved</code>) and safely falls back to the unmodified foundation-model geometry in common readout.
+                </td>
+              </tr>
+              <tr>
+                <td>Endpoint &amp; 756 Sensitivity</td>
+                <td>
+                  <span class="pill pill-amber">Disclosed Limits</span>
+                  Complete 144-row matrix executed across <code>504</code> (×2) and <code>756</code> resolution sensitivity controls without post-hoc threshold tuning.
+                </td>
+                <td>
+                  Partially observed outer leg tips retain <strong>~89 mm endpoint residuals</strong>; scaling DA3 to <code>756</code> causes <strong>12 recall regressions</strong> vs. strong controls, so <code>504</code> stays locked.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Decoupled Architecture -->
+    <section id="try" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">05 · Try It Yourself &amp; Systems Engineering</div>
+          <h2 class="section-title">1-Minute Blender Installer &amp; Five-Layer Decoupled Architecture</h2>
+          <p class="section-desc">
+            Test the real 3D workbench on your own machine in 60 seconds, or inspect the decoupled multi-process Python architecture.
+          </p>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="panel-card">
+            <h3>Try in Blender 5.2 LTS (No GPU or Python Setup)</h3>
+            <p style="font-size: 0.91rem; color: var(--ink-secondary); margin: 0">
+              The <strong>69 KB add-on installer</strong> bundles the complete Blender 5.2 workbench UI together with all 32 pre-computed 3D benchmark comparisons.
+            </p>
+
+            <ol class="steps-list">
+              <li>
+                <span class="step-circle">1</span>
+                <div>
+                  <strong>Download the ZIP:</strong> Grab <code>creator_recon-0.4.0.zip</code> below (SHA-256 verified on GitHub Releases).
+                </div>
+              </li>
+              <li>
+                <span class="step-circle">2</span>
+                <div>
+                  <strong>Install from Disk:</strong> In Blender 5.2 LTS, open <code>Edit → Preferences → Add-ons → Install from Disk...</code> and enable <strong>Creator: Thin Structure Reconstruction</strong>.
+                </div>
+              </li>
+              <li>
+                <span class="step-circle">3</span>
+                <div>
+                  <strong>Compare, Keep, or Revert:</strong> Press <code>N</code> in the 3D Viewport → <strong>Creator</strong> tab → import any example, toggle <strong>Both / Candidate / Control</strong>, click <strong>Keep candidate copy</strong> for an editable mesh, or <strong>Withdraw</strong> non-destructively.
+                </div>
+              </li>
+            </ol>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/Pluto114/Creator/releases/download/v0.4.0/creator_recon-0.4.0.zip"
+              >
+                ⬇ creator_recon-0.4.0.zip (69 KB)
+              </a>
+              <a
+                class="btn btn-outline"
+                href="https://github.com/Pluto114/Creator/releases/tag/v0.4.0"
+                target="_blank"
+                rel="noopener"
+              >
+                Release Notes &amp; Full Inputs ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3>Five-Layer Core &amp; Process Isolation</h3>
+            <p style="font-size: 0.91rem; color: var(--ink-secondary); margin: 0">
+              Heavy PyTorch/CUDA weights never enter Blender, and evaluation ground truth is strictly isolated from inference workers:
+            </p>
+
+            <div class="arch-stack">
+              <div class="arch-layer">
+                <code>blender_addon (v0.4.0)</code>
+                <span>Thin bpy UI, live 3D toggle, editable copy &amp; safe withdrawal</span>
+              </div>
+              <div class="arch-layer">
+                <code>contracts &amp; domain</code>
+                <span>JSON Schemas, content-addressed point snapshots &amp; curve patches</span>
+              </div>
+              <div class="arch-layer">
+                <code>refinement &amp; eval</code>
+                <span>Multi-view association, cylinder screen &amp; dual-track scoring</span>
+              </div>
+              <div class="arch-layer">
+                <code>infrastructure</code>
+                <span>Windows Job Object process supervisor, cancellation &amp; crash recovery</span>
+              </div>
+              <div class="arch-layer">
+                <code>backends/da3</code>
+                <span>Isolated Depth Anything 3 (DA3-LARGE-1.1) CUDA environment</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Author Profile & Systems Heritage -->
+    <section id="author" class="section" style="border-bottom: none">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">06 · Author &amp; Engineering Foundation</div>
+          <h2 class="section-title">Jierui Zhao — Visual Computing &amp; Software Systems</h2>
+          <p class="section-desc">
+            Researching the bridge between learned 3D visual priors, rigorous multi-view geometry, and fault-tolerant interactive graphics pipelines.
+          </p>
+        </div>
+
+        <div class="heritage-grid">
+          <div class="heritage-card">
+            <div class="heritage-meta">RESEARCH PROFILE</div>
+            <h3>Jierui Zhao</h3>
+            <p>
+              B.Eng. in Software Engineering at Xiamen University of Technology (Expected Jun 2027 · Major GPA <strong>3.91 / 5.0</strong>, 88.2 / 100). Focused on 3D reconstruction, geometric modeling, and real-time rendering systems.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.84rem; font-weight: 600; color: var(--teal)">
+              <a href="https://github.com/Pluto114" target="_blank" rel="noopener">GitHub (@Pluto114) ↗</a>
+              <span>·</span>
+              <a href="mailto:zhaojerry114514@gmail.com">zhaojerry114514@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="heritage-card">
+            <div class="heritage-meta">EARLIER ENGINE · C++17 &amp; OPENGL</div>
+            <h3>Creator (v1): 3D Scene Compiler &amp; Editor</h3>
+            <p>
+              Four-layer C++17 / OpenGL / GLSL real-time engine implementing PBR, IBL, shadow mapping, ray-AABB gizmo picking, a natural-language <strong>Scene IR</strong> spatial constraint solver, and an asynchronous GPU asset pipeline.
+            </p>
+            <a
+              href="https://github.com/Pluto114/Creator/tree/353d885"
+              target="_blank"
+              rel="noopener"
+              style="font-size: 0.84rem; font-weight: 600; color: var(--teal)"
+            >
+              Inspect C++17 Heritage in Git History (353d885) ↗
+            </a>
+          </div>
+
+          <div class="heritage-card">
+            <div class="heritage-meta">PRODUCTION SYSTEMS · 18,000 USERS</div>
+            <h3>Unihelper: Serverless &amp; Hybrid RAG Platform</h3>
+            <p>
+              Engineered a 50+ cloud-function Node.js backend serving 18,000 campus users (1,800 DAU, 180 concurrent requests) with RBAC, optimistic-locked state machines, and a multi-channel citation-traced Hybrid RAG engine.
+            </p>
+            <span class="mono" style="font-size: 0.78rem; color: var(--ink-muted)">
+              Node.js · Serverless · Vector Search · Fault-Tolerant Fallbacks
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Creator</strong> · Multi-View Thin-Structure Reconstruction Research · Built by Jierui Zhao
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Pluto114/Creator" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="https://github.com/Pluto114/Creator/releases/tag/v0.4.0" target="_blank" rel="noopener">Download v0.4.0</a>
+        <a href="https://github.com/Pluto114/Creator/blob/main/docs/RESEARCH-INDEX.md" target="_blank" rel="noopener">150 Experiment Reports</a>
+        <a href="https://github.com/Pluto114/Creator/blob/main/README.zh-CN.md" target="_blank" rel="noopener">中文说明</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/benchmark-data.js"></script>
+  <script src="js/workbench3d.js"></script>
+</body>
+</html>
