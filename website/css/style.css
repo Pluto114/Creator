@@ -131,10 +131,11 @@ code,
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 22px;
-  font-size: 0.88rem;
+  gap: 16px;
+  font-size: 0.84rem;
   font-weight: 500;
   color: var(--ink-secondary);
+  white-space: nowrap;
 }
 
 .nav-links a:hover {
@@ -665,43 +666,48 @@ section.section {
 
 .viewport-legend {
   position: absolute;
-  left: 14px;
+  left: 12px;
   bottom: 12px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 14px;
-  padding: 7px 12px;
+  gap: 11px;
+  padding: 6px 10px;
   border-radius: 8px;
-  background: rgba(11, 17, 32, 0.82);
+  background: rgba(11, 17, 32, 0.86);
   border: 1px solid rgba(51, 65, 85, 0.7);
-  font-size: 0.77rem;
+  font-size: 0.73rem;
   color: #cbd5e1;
   pointer-events: none;
+  z-index: 3;
 }
 
 .legend-item {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
+  white-space: nowrap;
 }
 
 .legend-swatch {
-  width: 14px;
+  width: 12px;
   height: 4px;
   border-radius: 2px;
 }
 
 .viewport-hint {
   position: absolute;
-  right: 14px;
+  right: 12px;
   bottom: 12px;
-  font-size: 0.74rem;
-  color: #64748b;
-  background: rgba(11, 17, 32, 0.72);
+  font-size: 0.71rem;
+  color: #94a3b8;
+  background: rgba(11, 17, 32, 0.82);
+  border: 1px solid rgba(51, 65, 85, 0.5);
   padding: 5px 9px;
-  border-radius: 6px;
+  border-radius: 7px;
   pointer-events: none;
+  white-space: nowrap;
+  z-index: 3;
 }
 
 .abstention-overlay {
@@ -1139,6 +1145,12 @@ table.findings-table {
 
 .footer-links a:hover {
   color: var(--teal);
+}
+
+@media (max-width: 1120px) {
+  .brand-sub {
+    display: none;
+  }
 }
 
 @media (max-width: 980px) {
