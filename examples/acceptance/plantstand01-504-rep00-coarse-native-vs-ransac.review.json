@@ -1,0 +1,68 @@
+{
+  "schema": "creator-acceptance-review-1",
+  "run_id": "g2-limited-synthetic-acceptance-20261110-001",
+  "control_label": "same-batch strategy RANSAC",
+  "coordinate_space": "saved_method_coordinates_without_display_transform",
+  "source_normal_sha256": "fcd4445442f5cd2c24cd597fd2ff324f896d02b9d0ae1dc5d26d27a457a7dcde",
+  "source_decision_sha256": "724a11e0ed15ce0450cb09094ed9ccee67d6592b5006fa67e3946c1c1b7857a7",
+  "source_evaluation_sha256": "fee4515d0b17924941a4f42c18b34204acc571282e0294254c407cf152283c2c",
+  "case_id": "plantstand01",
+  "process_res": 504,
+  "repeat": 0,
+  "fraction": 0.005,
+  "representation": "native",
+  "comparison": "ransac",
+  "acceptance_scope": "limited_synthetic_default_504",
+  "research_status": "G2_LIMITED_SYNTHETIC_RESEARCH_ONLY",
+  "gate_status": "PASSED_FIXED_BATCH",
+  "scope_applies_to_configuration": true,
+  "candidate": {
+    "state": "accepted",
+    "segments": [
+      [
+        [
+          0.0010406250167782206,
+          -0.5418495275927806,
+          -1.3251147955712483
+        ],
+        [
+          0.00020212179776985103,
+          -0.44116762413396915,
+          -0.32938445650723885
+        ]
+      ],
+      [
+        [
+          0.0001859967358658439,
+          -0.4392314336828381,
+          -0.31023579614062324
+        ],
+        [
+          -0.0007223817513932232,
+          -0.330159371602459,
+          0.7684720711787204
+        ]
+      ]
+    ],
+    "geometry_sha256": "91c4b892f0379d87a0a279e0cefd7a61f303dc92d8516a86ff43ef3b2a7ff59b"
+  },
+  "control": {
+    "state": "accepted_change",
+    "segments": [
+      [
+        [
+          0.004403620828303327,
+          -0.5392231633330048,
+          -1.3354213101949002
+        ],
+        [
+          0.00384757964977013,
+          -0.31101682849077417,
+          0.7743990879525886
+        ]
+      ]
+    ],
+    "geometry_sha256": "7f4f4b80d2fa3632b069489dd64647f069e450b5bde731cbd405fcf32c634fbb"
+  },
+  "row_key": "plantstand01 / 504 / rep-00 / baseline / 0.0050 / native / ransac"
+}

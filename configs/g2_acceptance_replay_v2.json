@@ -1,0 +1,71 @@
+{
+  "run_id": "g2-acceptance-replay-dev-20261109-002",
+  "case_ids": [
+    "r01",
+    "r02",
+    "r03",
+    "chair01",
+    "aframe01"
+  ],
+  "repeat_ids": [
+    0,
+    1
+  ],
+  "repeats": 2,
+  "arms": [
+    "base",
+    "baseline",
+    "cylinder_support",
+    "depth_tls_single_span",
+    "depth_ransac_single_span",
+    "baseline_boundary"
+  ],
+  "scales": [
+    0.0025,
+    0.005
+  ],
+  "model": "large",
+  "process_res": 504,
+  "process_res_method": "upper_bound_resize",
+  "pipeline_version": "source-aware-rgb-gap-pipeline-1",
+  "native_flow_version": "fresh-source-aware-native-pipeline-1",
+  "maximum_iterations": 32,
+  "expected_workers": 10,
+  "expected_parent_rows": 120,
+  "expected_strategy_rows": 120,
+  "expected_total_rows": 240,
+  "worker_timeout_seconds": 1800,
+  "sequential_workers": true,
+  "automatic_retry": false,
+  "inference_cache": false,
+  "historical_parent_rows_used": false,
+  "seed": 0,
+  "pythonhashseed": "0",
+  "normal_gt_or_score_reads": false,
+  "evaluate_only_after_complete_normal_inventory": true,
+  "protocol_path": "docs/experiments/2026-11-09-g2-acceptance-replay-v2-addendum.md",
+  "additional_frozen_sources": [
+    "scripts/evaluate_g2_acceptance_replay.py",
+    "scripts/audit_g2_acceptance_replay.py",
+    "tests/test_g2_acceptance_quality.py",
+    "experiments/src/creator_eval/g2_acceptance_repeatability.py",
+    "tests/test_g2_acceptance_repeatability.py",
+    "scripts/run_g2_acceptance_replay.py",
+    "scripts/evaluate_g2_acceptance_replay_v2.py",
+    "scripts/audit_g2_acceptance_replay_v2.py",
+    "configs/g2_acceptance_replay_v1.json",
+    "docs/experiments/2026-11-09-g2-acceptance-replay-protocol.md",
+    "tests/test_g2_acceptance_source_inventory.py"
+  ],
+  "comparison_tolerance": 0,
+  "quality_delta_epsilon": 1e-12,
+  "quality_gate_source": "g2-dual-family-end-to-end-dev-20261106-001 plus same-input parent protection; no new metric thresholds",
+  "quality_gate": "For each repeat: complete execution and scoring; strategy common output loses no clean recovery and adds no false/gap length against same-batch base/TLS/RANSAC, baseline or boundary has a recovery gain over base; strategy preserves all same-arm parent clean recovery and false/gap length in common and applicable native outputs. Native controls and boundary-specific gain reported separately.",
+  "scope": "Latest fixed method, five seen synthetic cases and 25 original RGB images, 30 existing assistant interior marks; two fresh runs on one machine. Candidate acceptance rehearsal, not independent testing or full G2 GO.",
+  "independent_capture": false,
+  "blind_evaluation": false,
+  "independent_confirmation": false,
+  "stable_promotion_allowed": false,
+  "physical_source_exclusion_claimed": false,
+  "source_inventory_revision": "exact_torch_classes_and_ops_runtime_pseudo_module_exclusions_only"
+}

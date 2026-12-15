@@ -1,0 +1,45 @@
+{
+  "run_id": "g2-hybrid-pool-native-dev-20261105-001",
+  "method_version": "retained-hybrid-image-family-1",
+  "source_run_id": "g2-self-consistent-pool-dev-20261105-001",
+  "source_artifacts_sha256": {
+    "plan.json": "9d48fc56554e18b5972a5c5c93eeeb214b830f09fc48544e9f8f9a3a8abb9287",
+    "normal.json": "46c5bfaa275d7a3e54c10dcada8a4266fdb83dbb277cd774216e814fe0e4e663"
+  },
+  "candidate_cap": 8,
+  "image_hypotheses": {
+    "minimum_rows": 52,
+    "minimum_y_span": 150.0,
+    "inlier_distance_px": 1.2,
+    "trials": 1024,
+    "seed": 19092027,
+    "deduplicate_separation_px": 1.0,
+    "maximum_models": 8
+  },
+  "expected_unique_families": 20,
+  "expected_frame_slots": 40,
+  "expected_source_candidates": 3028,
+  "expected_fallback_sources": 92,
+  "expected_family_candidates": 2830,
+  "expected_native_snapshots": 8,
+  "expected_native_arm_slots": 16,
+  "preserve_candidate_order_and_fields": true,
+  "preserve_unresolved_fallbacks": true,
+  "preserve_normalization_complete": true,
+  "native_entry_gate": "family_source_accounting_complete_not_all_sources_converged",
+  "native_policy": {
+    "legacy": "original_all_assignment_cylinder_allfinite_compatible_selector",
+    "guard": "original_reconstruct_fixture_narrow"
+  },
+  "scope": "actual fixed cap8 of supplied retained hybrid family; no full-family or physical identity completeness claim",
+  "new_image_tls_calls": 0,
+  "rng_enumeration_calls": 0,
+  "new_model_calls": 0,
+  "common_context_calls": 0,
+  "downstream_96_calls": 0,
+  "new_scores": 0,
+  "gt_read": false,
+  "profiler": false,
+  "retry": false,
+  "post_result_tuning": false
+}

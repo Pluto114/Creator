@@ -1,0 +1,56 @@
+{
+  "run_id": "g2-limited-synthetic-acceptance-20261110-001",
+  "case_ids": [
+    "coatstand01",
+    "plantstand01"
+  ],
+  "schedule": [
+    [
+      504,
+      0
+    ],
+    [
+      504,
+      1
+    ],
+    [
+      756,
+      0
+    ]
+  ],
+  "arms": [
+    "base",
+    "baseline",
+    "cylinder_support",
+    "depth_tls_single_span",
+    "depth_ransac_single_span",
+    "baseline_boundary"
+  ],
+  "scales": [
+    0.0025,
+    0.005
+  ],
+  "model": "large",
+  "primary_process_res": 504,
+  "pipeline_version": "source-aware-rgb-gap-pipeline-1",
+  "native_flow_version": "fresh-source-aware-native-pipeline-1",
+  "maximum_iterations": 32,
+  "expected_workers": 6,
+  "expected_parent_rows": 72,
+  "expected_strategy_rows": 72,
+  "expected_total_rows": 144,
+  "worker_timeout_seconds": 1800,
+  "sequential_workers": true,
+  "automatic_retry": false,
+  "inference_cache": false,
+  "historical_parent_rows_used": false,
+  "seed": 0,
+  "pythonhashseed": "0",
+  "normal_gt_or_score_reads": false,
+  "evaluate_only_after_complete_normal_inventory": true,
+  "comparison_tolerance": 0,
+  "quality_delta_epsilon": 1e-12,
+  "protocol_path": "docs/experiments/2026-11-10-g2-limited-synthetic-acceptance-protocol.md",
+  "method_freeze_sha256": "56ba529335428533862cb674e35fa73d43c410f86f54582bd9c19b0c18a5bdc8",
+  "scope": "Frozen prior method, two unseen controlled synthetic assets; not real capture or whole-object topology."
+}

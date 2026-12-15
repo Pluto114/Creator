@@ -1,0 +1,56 @@
+{
+  "schema": "creator-acceptance-review-1",
+  "run_id": "g2-limited-synthetic-acceptance-20261110-001",
+  "control_label": "same-batch baseline parent",
+  "coordinate_space": "saved_method_coordinates_without_display_transform",
+  "source_normal_sha256": "fcd4445442f5cd2c24cd597fd2ff324f896d02b9d0ae1dc5d26d27a457a7dcde",
+  "source_decision_sha256": "724a11e0ed15ce0450cb09094ed9ccee67d6592b5006fa67e3946c1c1b7857a7",
+  "source_evaluation_sha256": "fee4515d0b17924941a4f42c18b34204acc571282e0294254c407cf152283c2c",
+  "case_id": "plantstand01",
+  "process_res": 756,
+  "repeat": 0,
+  "fraction": 0.0025,
+  "representation": "common",
+  "comparison": "parent",
+  "acceptance_scope": "limited_synthetic_default_504",
+  "research_status": "G2_LIMITED_SYNTHETIC_RESEARCH_ONLY",
+  "gate_status": "FAILED_FIXED_BATCH",
+  "scope_applies_to_configuration": false,
+  "candidate": {
+    "state": "complete",
+    "segments": [
+      [
+        [
+          0.0002209114693487222,
+          -0.5491782091076318,
+          -1.3291706645994472
+        ],
+        [
+          0.0006000793000087664,
+          -0.31472836109870383,
+          0.7734263120834686
+        ]
+      ]
+    ],
+    "geometry_sha256": "30a3735839874154c4f2cf2d8079daf1692a447e00e956f549d1cee5de933e16"
+  },
+  "control": {
+    "state": "complete",
+    "segments": [
+      [
+        [
+          0.0005803348085673606,
+          -0.5493340670483996,
+          -1.3291452794763547
+        ],
+        [
+          0.0005359000375208203,
+          -0.31407317367691523,
+          0.7733626559849021
+        ]
+      ]
+    ],
+    "geometry_sha256": "bdc97112508b7e66465c4650ddb5e133f7ec4aa94e8446e3035065c06089673a"
+  },
+  "row_key": "plantstand01 / 756 / rep-00 / baseline / 0.0025 / common / parent"
+}

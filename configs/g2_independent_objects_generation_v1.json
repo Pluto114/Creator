@@ -1,0 +1,719 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-independent-scenes-v1-20261022",
+  "blender": "D:/CloudMusic/steam/steamapps/common/Blender/blender.exe",
+  "declared_cad": "configs/rod_fixture_cad_v1.json",
+  "declared_cad_sha256": "98e4a41d83758e171aa72984258df7ade444570226a7234f0cc01d9c3d38bebd",
+  "scope": "Predeclared new assembly geometries for controlled synthetic cross-object testing. Shared renderer, acquisition, fixture and author; not externally authored assets, independent real capture or an independent human-blind study.",
+  "generator": {
+    "size_wh": [
+      640,
+      480
+    ],
+    "angles_degrees": [
+      -32,
+      -14,
+      3,
+      19,
+      35
+    ],
+    "camera_radius_m": 5.8,
+    "camera_height_m": 0.12,
+    "camera_lens_mm": 49,
+    "render_samples": 48,
+    "brick_axes": "XZ",
+    "exposure": -2,
+    "independent_probes": true,
+    "guide_xyxy": [
+      [
+        319.5,
+        20
+      ],
+      [
+        319.5,
+        459
+      ]
+    ],
+    "guide_source": "fixed_screen_coordinates_independent_of_target_geometry",
+    "render_case_isolation": true,
+    "camera_heights_m": [
+      0.12,
+      0.75,
+      -0.45,
+      0.62,
+      -0.32
+    ]
+  },
+  "selection_policy": "Both listed objects retained regardless of calibration, annotation, inference or geometric success. No seed/config changes after rendering to seek better scores.",
+  "local_domain_policy": "Full predeclared central member is the requested local target, including both endpoints. Other assembly rods are context, not additional requested members. All predicted segments of the common local readout are scored; off-target rods are wrong-member output. No claim of whole-object topology recovery.",
+  "annotation_policy": {
+    "view_ids": [
+      "view_00",
+      "view_03"
+    ],
+    "points_per_view": 3,
+    "source": "Assistant visual inspection of published input RGB only; interior membership points, not endpoints or GT projections",
+    "missing_visibility": "Record unavailable; do not replace views, objects or coordinates after method/support/score results",
+    "operation_timing": "Record actual time from first RGB inspection to saved initial coordinates, including any RGB-only revisions"
+  },
+  "cases": [
+    {
+      "acquisition_kind": "controlled_synthetic_test",
+      "independent_capture": false,
+      "split": "test",
+      "occluder": false,
+      "lens_by_view_mm": [
+        49,
+        49,
+        49,
+        49,
+        49
+      ],
+      "case_id": "basket01",
+      "object_group_id": "synthetic-wire-basket-v1",
+      "source_asset_id": "procedural-wire-basket-assembly-v1",
+      "capture_session_id": "synthetic-g2-20261022-basket01",
+      "label": "wire_basket_front_central_upright",
+      "target": {
+        "present": true,
+        "endpoints": [
+          [
+            0,
+            0,
+            -0.65
+          ],
+          [
+            0,
+            0,
+            0.75
+          ]
+        ],
+        "radius": 0.01,
+        "material": "matte"
+      },
+      "distractors": [
+        {
+          "endpoints": [
+            [
+              -0.6,
+              0,
+              -0.65
+            ],
+            [
+              0.6,
+              0,
+              -0.65
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_perimeter_rail"
+        },
+        {
+          "endpoints": [
+            [
+              0.6,
+              0,
+              -0.65
+            ],
+            [
+              0.6,
+              0.65,
+              -0.65
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_perimeter_rail"
+        },
+        {
+          "endpoints": [
+            [
+              0.6,
+              0.65,
+              -0.65
+            ],
+            [
+              -0.6,
+              0.65,
+              -0.65
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_perimeter_rail"
+        },
+        {
+          "endpoints": [
+            [
+              -0.6,
+              0.65,
+              -0.65
+            ],
+            [
+              -0.6,
+              0,
+              -0.65
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_perimeter_rail"
+        },
+        {
+          "endpoints": [
+            [
+              -0.6,
+              0,
+              0.75
+            ],
+            [
+              0.6,
+              0,
+              0.75
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_perimeter_rail"
+        },
+        {
+          "endpoints": [
+            [
+              0.6,
+              0,
+              0.75
+            ],
+            [
+              0.6,
+              0.65,
+              0.75
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_perimeter_rail"
+        },
+        {
+          "endpoints": [
+            [
+              0.6,
+              0.65,
+              0.75
+            ],
+            [
+              -0.6,
+              0.65,
+              0.75
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_perimeter_rail"
+        },
+        {
+          "endpoints": [
+            [
+              -0.6,
+              0.65,
+              0.75
+            ],
+            [
+              -0.6,
+              0,
+              0.75
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_perimeter_rail"
+        },
+        {
+          "endpoints": [
+            [
+              -0.6,
+              0,
+              -0.65
+            ],
+            [
+              -0.6,
+              0,
+              0.75
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_corner_upright"
+        },
+        {
+          "endpoints": [
+            [
+              -0.6,
+              0.65,
+              -0.65
+            ],
+            [
+              -0.6,
+              0.65,
+              0.75
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_corner_upright"
+        },
+        {
+          "endpoints": [
+            [
+              0.6,
+              0,
+              -0.65
+            ],
+            [
+              0.6,
+              0,
+              0.75
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_corner_upright"
+        },
+        {
+          "endpoints": [
+            [
+              0.6,
+              0.65,
+              -0.65
+            ],
+            [
+              0.6,
+              0.65,
+              0.75
+            ]
+          ],
+          "radius": 0.018,
+          "role": "basket_corner_upright"
+        },
+        {
+          "endpoints": [
+            [
+              -0.3,
+              0,
+              -0.65
+            ],
+            [
+              -0.3,
+              0,
+              0.75
+            ]
+          ],
+          "radius": 0.011,
+          "role": "basket_front_grid"
+        },
+        {
+          "endpoints": [
+            [
+              0.3,
+              0,
+              -0.65
+            ],
+            [
+              0.3,
+              0,
+              0.75
+            ]
+          ],
+          "radius": 0.011,
+          "role": "basket_front_grid"
+        },
+        {
+          "endpoints": [
+            [
+              -0.3,
+              0.65,
+              -0.65
+            ],
+            [
+              -0.3,
+              0.65,
+              0.75
+            ]
+          ],
+          "radius": 0.011,
+          "role": "basket_back_grid"
+        },
+        {
+          "endpoints": [
+            [
+              0,
+              0.65,
+              -0.65
+            ],
+            [
+              0,
+              0.65,
+              0.75
+            ]
+          ],
+          "radius": 0.011,
+          "role": "basket_back_grid"
+        },
+        {
+          "endpoints": [
+            [
+              0.3,
+              0.65,
+              -0.65
+            ],
+            [
+              0.3,
+              0.65,
+              0.75
+            ]
+          ],
+          "radius": 0.011,
+          "role": "basket_back_grid"
+        },
+        {
+          "endpoints": [
+            [
+              -0.6,
+              0.325,
+              -0.65
+            ],
+            [
+              -0.6,
+              0.325,
+              0.75
+            ]
+          ],
+          "radius": 0.011,
+          "role": "basket_side_grid"
+        },
+        {
+          "endpoints": [
+            [
+              0.6,
+              0.325,
+              -0.65
+            ],
+            [
+              0.6,
+              0.325,
+              0.75
+            ]
+          ],
+          "radius": 0.011,
+          "role": "basket_side_grid"
+        }
+      ],
+      "reference_seed": 26102201
+    },
+    {
+      "acquisition_kind": "controlled_synthetic_test",
+      "independent_capture": false,
+      "split": "test",
+      "occluder": false,
+      "lens_by_view_mm": [
+        49,
+        49,
+        49,
+        49,
+        49
+      ],
+      "case_id": "truss01",
+      "object_group_id": "synthetic-triangular-truss-v1",
+      "source_asset_id": "procedural-triangular-prism-truss-v1",
+      "capture_session_id": "synthetic-g2-20261022-truss01",
+      "label": "triangular_prism_truss_front_longitudinal",
+      "target": {
+        "present": true,
+        "endpoints": [
+          [
+            0,
+            0,
+            -0.8
+          ],
+          [
+            0,
+            0,
+            0.85
+          ]
+        ],
+        "radius": 0.009,
+        "material": "matte"
+      },
+      "distractors": [
+        {
+          "endpoints": [
+            [
+              -0.55,
+              0.65,
+              -0.8
+            ],
+            [
+              -0.55,
+              0.65,
+              0.85
+            ]
+          ],
+          "radius": 0.016,
+          "role": "truss_other_longitudinal"
+        },
+        {
+          "endpoints": [
+            [
+              0.55,
+              0.65,
+              -0.8
+            ],
+            [
+              0.55,
+              0.65,
+              0.85
+            ]
+          ],
+          "radius": 0.016,
+          "role": "truss_other_longitudinal"
+        },
+        {
+          "endpoints": [
+            [
+              0,
+              0,
+              -0.8
+            ],
+            [
+              -0.55,
+              0.65,
+              -0.8
+            ]
+          ],
+          "radius": 0.014,
+          "role": "truss_triangular_ring"
+        },
+        {
+          "endpoints": [
+            [
+              -0.55,
+              0.65,
+              -0.8
+            ],
+            [
+              0.55,
+              0.65,
+              -0.8
+            ]
+          ],
+          "radius": 0.014,
+          "role": "truss_triangular_ring"
+        },
+        {
+          "endpoints": [
+            [
+              0.55,
+              0.65,
+              -0.8
+            ],
+            [
+              0,
+              0,
+              -0.8
+            ]
+          ],
+          "radius": 0.014,
+          "role": "truss_triangular_ring"
+        },
+        {
+          "endpoints": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              -0.55,
+              0.65,
+              0
+            ]
+          ],
+          "radius": 0.014,
+          "role": "truss_triangular_ring"
+        },
+        {
+          "endpoints": [
+            [
+              -0.55,
+              0.65,
+              0
+            ],
+            [
+              0.55,
+              0.65,
+              0
+            ]
+          ],
+          "radius": 0.014,
+          "role": "truss_triangular_ring"
+        },
+        {
+          "endpoints": [
+            [
+              0.55,
+              0.65,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "radius": 0.014,
+          "role": "truss_triangular_ring"
+        },
+        {
+          "endpoints": [
+            [
+              0,
+              0,
+              0.85
+            ],
+            [
+              -0.55,
+              0.65,
+              0.85
+            ]
+          ],
+          "radius": 0.014,
+          "role": "truss_triangular_ring"
+        },
+        {
+          "endpoints": [
+            [
+              -0.55,
+              0.65,
+              0.85
+            ],
+            [
+              0.55,
+              0.65,
+              0.85
+            ]
+          ],
+          "radius": 0.014,
+          "role": "truss_triangular_ring"
+        },
+        {
+          "endpoints": [
+            [
+              0.55,
+              0.65,
+              0.85
+            ],
+            [
+              0,
+              0,
+              0.85
+            ]
+          ],
+          "radius": 0.014,
+          "role": "truss_triangular_ring"
+        },
+        {
+          "endpoints": [
+            [
+              0,
+              0,
+              -0.8
+            ],
+            [
+              -0.55,
+              0.65,
+              0
+            ]
+          ],
+          "radius": 0.012,
+          "role": "truss_lower_diagonal"
+        },
+        {
+          "endpoints": [
+            [
+              -0.55,
+              0.65,
+              0
+            ],
+            [
+              0,
+              0,
+              0.85
+            ]
+          ],
+          "radius": 0.012,
+          "role": "truss_upper_diagonal"
+        },
+        {
+          "endpoints": [
+            [
+              -0.55,
+              0.65,
+              -0.8
+            ],
+            [
+              0.55,
+              0.65,
+              0
+            ]
+          ],
+          "radius": 0.012,
+          "role": "truss_lower_diagonal"
+        },
+        {
+          "endpoints": [
+            [
+              0.55,
+              0.65,
+              0
+            ],
+            [
+              -0.55,
+              0.65,
+              0.85
+            ]
+          ],
+          "radius": 0.012,
+          "role": "truss_upper_diagonal"
+        },
+        {
+          "endpoints": [
+            [
+              0.55,
+              0.65,
+              -0.8
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "radius": 0.012,
+          "role": "truss_lower_diagonal"
+        },
+        {
+          "endpoints": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.55,
+              0.65,
+              0.85
+            ]
+          ],
+          "radius": 0.012,
+          "role": "truss_upper_diagonal"
+        }
+      ],
+      "reference_seed": 26102202
+    }
+  ],
+  "generation_checks": {
+    "full_raster_gt_arrays": false,
+    "sparse_independent_ray_probes": true,
+    "all_10_rgb_required": true
+  },
+  "seed_disclosure": "Reference seeds are frozen but fixture replacement removes the old random reference textures; the new assembly geometry is the cross-object difference, not an asserted random-background difference."
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "protocol_id": "g2-independent-synthetic-test-v1",
+  "run_id": "g2-independent-objects-20261022-001",
+  "scene_run_id": "g2-independent-scenes-v1-20261022",
+  "input_manifest": "data/inputs/g2-independent-scenes-v1-20261022/manifest.json",
+  "anchors_manifest": "data/inputs/g2-independent-rgb-anchors-v1-20261022/manifest.json",
+  "method_source": ".runtime/experiments/g1-object-rgb-v1-20261006/method_config.json",
+  "cases": [
+    "basket01",
+    "truss01"
+  ],
+  "resolutions": [
+    504,
+    756
+  ],
+  "arms": [
+    "base",
+    "baseline",
+    "cylinder_support",
+    "depth_tls_single_span",
+    "depth_ransac_single_span",
+    "baseline_boundary"
+  ],
+  "scales": [
+    0.0025,
+    0.005
+  ],
+  "expected_rows": 48,
+  "planned_new_da3_calls": 4,
+  "model": "large",
+  "model_revision": "0e109ae307c5982f319a67cf6f9f99ccdc0ec97c",
+  "upstream_commit": "3d835ec1a5802d64a8b8b15f817a1ab54809bfe4",
+  "worker_timeout_seconds": 900,
+  "gpu_concurrency": 1,
+  "seed": 0,
+  "use_ray_pose": false,
+  "align_to_input_ext_scale": true,
+  "ref_view_strategy": "saddle_balanced",
+  "process_res_method": "upper_bound_resize",
+  "infer_gs": false,
+  "annotation_view_ids": [
+    "view_00",
+    "view_03"
+  ],
+  "annotation_points_per_view": 3,
+  "physical_policy": {
+    "curve_tolerance_m": 0.025,
+    "curve_spacing_m": 0.002,
+    "gap_endpoint_guard_m": 0.025,
+    "endpoint_numeric_relative_tolerance": 1e-10,
+    "coordinate_policy": "declared_fixture_world_m_no_alignment"
+  },
+  "scope": "First fixed cross-object test of two predeclared controlled synthetic assemblies. Shared author, renderer, marked local straight-member task and metric fixture; no independent real capture or universal reconstruction claim.",
+  "input_policy": {
+    "only": "Anonymous RGB input manifest, published RGB, supplied metric-reference CAD, RGB-only assistant anchors and fixed method",
+    "views_per_case": 5,
+    "original_size_wh": [
+      640,
+      480
+    ],
+    "calibration": "Fresh RGB marker calibration once per object, shared by its two resolutions; no true cameras",
+    "roi": "Predeclared fixed screen guide plus frozen RGB-only interior membership samples; all arms share inputs",
+    "crop": false,
+    "held_out_views_used": false,
+    "new_capture_information_by_resolution": false,
+    "upsampling_disclosure": "756 exceeds the original640 long edge; it changes processing density, not captured detail",
+    "generation_config_read_by_normal": false
+  },
+  "evaluation_policy": {
+    "order": "generation freeze -> render -> RGB-only annotation freeze -> inference freeze -> full normal/failure inventory -> evaluate",
+    "normal_gt_access": false,
+    "tracks": [
+      "complete_candidate_common_reader",
+      "native_patch_diagnostic"
+    ],
+    "reader": "creator_eval.rgb_bracketed_occupancy_readout:BracketedOccupancyReadout",
+    "candidate": "baseline_boundary / boundary-patch-1",
+    "domain": "Full predeclared local target member including endpoints; every returned segment is scored; no score-based region trimming",
+    "failure": "Keep all48 rows including calibration/annotation/worker/model/reader failures; unavailable metrics null, empty positive R0/Pnull",
+    "aggregation": "Publish every object/resolution/arm/scale. No winner selection or automatic G2 pass. Successful and failed cross-object transfer both reported.",
+    "no_evaluation_alignment": true,
+    "no_post_test_tuning": true
+  },
+  "cost_policy": {
+    "automatic_retry": false,
+    "fallback_resolution": null,
+    "download_weights": false,
+    "rebuild_environment": false,
+    "calibration_calls_planned": 2,
+    "model_calls_planned": 4,
+    "gpu_memory": "Process torch allocator peak allocated/reserved, not whole-device physical peak",
+    "annotation": "Assistant wall-clock/operations reported separately from human timing and new capture labor",
+    "timing": "Separate render, RGB calibration, each fresh model worker, integration/readout and evaluation; no controlled speedup claims from shared-desktop single runs"
+  },
+  "object_identities": [
+    {
+      "case_id": "basket01",
+      "object_group_id": "synthetic-wire-basket-v1",
+      "source_asset_id": "procedural-wire-basket-assembly-v1",
+      "capture_session_id": "synthetic-g2-20261022-basket01",
+      "split": "test",
+      "acquisition_kind": "controlled_synthetic_test",
+      "independent_capture": false
+    },
+    {
+      "case_id": "truss01",
+      "object_group_id": "synthetic-triangular-truss-v1",
+      "source_asset_id": "procedural-triangular-prism-truss-v1",
+      "capture_session_id": "synthetic-g2-20261022-truss01",
+      "split": "test",
+      "acquisition_kind": "controlled_synthetic_test",
+      "independent_capture": false
+    }
+  ]
+}

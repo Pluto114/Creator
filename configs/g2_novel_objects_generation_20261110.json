@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-novel-objects-scenes-v1-20261110",
+  "blender": "D:/CloudMusic/steam/steamapps/common/Blender/blender.exe",
+  "declared_cad": "configs/rod_fixture_cad_v1.json",
+  "declared_cad_sha256": "98e4a41d83758e171aa72984258df7ade444570226a7234f0cc01d9c3d38bebd",
+  "scope": "Two independently predeclared new procedural assemblies rendered after method freeze using the existing reference fixture and acquisition. Controlled synthetic test only, not independent real capture or a human-blind study.",
+  "generator": {
+    "size_wh": [640, 480],
+    "angles_degrees": [-32, -14, 3, 19, 35],
+    "camera_radius_m": 5.8,
+    "camera_height_m": 0.12,
+    "camera_lens_mm": 49,
+    "render_samples": 48,
+    "brick_axes": "XZ",
+    "exposure": -2,
+    "independent_probes": true,
+    "guide_xyxy": [[319.5, 20], [319.5, 459]],
+    "guide_source": "fixed_screen_coordinates_independent_of_target_geometry",
+    "render_case_isolation": true,
+    "camera_heights_m": [0.12, 0.75, -0.45, 0.62, -0.32]
+  },
+  "selection_policy": "Retain both objects and all five views regardless of geometric, calibration, annotation, inference or scoring outcome. No asset replacement, score-guided tuning or automatic render retry.",
+  "method_visible_fields": "RGB bytes and hashes, image dimensions, natural-language local target request, supplied metric reference CAD/artwork and source provenance only. No target coordinates, true cameras, projected marks, ROI or guide endpoints.",
+  "generation_checks": {"full_raster_gt_arrays": false, "sparse_independent_ray_probes": true, "all_10_rgb_required": true},
+  "asset_recipes": [
+    {
+      "case_id": "coatstand01",
+      "object_group_id": "novel-radial-coat-stand-v1",
+      "source_asset_id": "procedural-radial-coat-stand-20261110-v1",
+      "capture_session_id": "synthetic-g2-20261110-coatstand01",
+      "reference_seed": 26111071,
+      "label": "radial_coat_stand_central_upright",
+      "parameters": {
+        "stem_bottom_m": -1.25,
+        "stem_top_m": 1.05,
+        "stem_radius_m": 0.014,
+        "arm_angles_degrees": [0, 60, 120, 180, 240, 300],
+        "arm_heights_m": [0.66, 0.86, 0.66, 0.86, 0.66, 0.86],
+        "arm_reach_m": 0.42,
+        "arm_rise_m": 0.09,
+        "arm_radius_m": 0.009,
+        "hook_height_m": 0.13,
+        "base_angles_degrees": [30, 150, 270],
+        "base_hub_height_m": -1.22,
+        "base_reach_m": 0.48,
+        "base_radius_m": 0.018,
+        "foot_height_m": -1.42
+      }
+    },
+    {
+      "case_id": "plantstand01",
+      "object_group_id": "novel-two-tier-circular-plant-stand-v1",
+      "source_asset_id": "procedural-two-tier-circular-plant-stand-20261110-v1",
+      "capture_session_id": "synthetic-g2-20261110-plantstand01",
+      "reference_seed": 26111072,
+      "label": "two_tier_circular_plant_stand_front_slanted_leg",
+      "parameters": {
+        "ring_radii_m": [0.44, 0.33],
+        "ring_heights_m": [-0.32, 0.78],
+        "ring_segments": 24,
+        "ring_phase_degrees": 270,
+        "ring_tube_radius_m": 0.009,
+        "leg_angles_degrees": [270, 30, 150],
+        "leg_radius_m": 0.012,
+        "foot_radius_m": 0.55,
+        "foot_height_m": -1.42,
+        "connector_radius_m": 0.008
+      }
+    }
+  ]
+}

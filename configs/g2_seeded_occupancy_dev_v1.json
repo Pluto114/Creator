@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-seeded-occupancy-dev-20261103-002",
+  "source_run_id": "g2-quantized-band-admission-dev-20261101-001",
+  "expected_new_rows": 96,
+  "expected_cached_quantized_rows": 96,
+  "expected_cached_strict_rows": 96,
+  "planned_filter_calls": 96,
+  "new_native_scoring_calls": 0,
+  "new_admission_calls": 0,
+  "new_full_readouts": 0,
+  "new_context_searches": 0,
+  "new_finite_builds": 0,
+  "new_da3_calls": 0,
+  "new_annotations": 0,
+  "physical_deepseek_calls": 0,
+  "automatic_retry": false,
+  "scope": "previously_seen_legacy_and_historical_safe_pruned_graphs",
+  "filter_policy": "Only for an original nonempty fixed_seed_expansion keep complete parent RGB components owned by an original occupied interval containing an original seed projection.",
+  "normal_policy": "Bind and save seed points with receipts. Complete all 96 normal rows before GT. Preserve exact parent segment order and endpoints.",
+  "evaluation_policy": "score_only_common_geometry_changed_vs_quantized_and_cache_all_native_scores",
+  "numeric_roundoff": 1e-12,
+  "representative_keys": [
+    [
+      "chair01",
+      756,
+      "base",
+      0.005
+    ],
+    [
+      "aframe01",
+      756,
+      "base",
+      0.005
+    ]
+  ],
+  "group_gates": {
+    "chair_756_coarse": "base_baseline_baseline_boundary_depth_ransac_single_span_all_preserve_R1_P1",
+    "aframe_756_coarse": "all_six_rows_have_zero_false_predicted_length_and_at_least_quantized_recovery"
+  },
+  "failure_policy": "any_execution_or_scoring_error_or_any_clean_recovery_loss_or_false_length_or_guarded_gap_increase_vs_either_control_or_no_recovery_gain_vs_strict_or_either_group_gate_failure_stops_route",
+  "independent_confirmation": false,
+  "method_version": "seeded-occupancy-components-1",
+  "expected_nonempty_seed_expansion_rows": 29,
+  "expected_replay_snapshots": 3,
+  "expected_unique_replay_keys": 14,
+  "seed_replay_policy": "Rebuild original unique base and sampled native inputs, match exact seed mask, replay selected seed expansion once per scope, verify original actual points count and hash."
+}

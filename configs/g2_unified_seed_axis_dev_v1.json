@@ -1,0 +1,34 @@
+{
+  "run_id": "g2-unified-seed-axis-dev-20261105-001",
+  "method_version": "unified-seed-axis-1",
+  "quantized_run_id": "g2-quantized-band-admission-dev-20261101-001",
+  "quantized_plan_sha256": "e54c77ed406988e84aed85fde205b413a0a99a980664773ce9d730e46032eeee",
+  "quantized_normal_sha256": "e1f3d5dc45b43f28eaaf62f81d57c80cbb994f3b470085592799e3e3fc29940d",
+  "live_input_plan_sha256": "1574223eabdf8060d1bcf8f20f964193cf8b54a4fcefd7a60f267e2a81fa4f00",
+  "reference_run_id": "g2-rejected-seed-axis-dev-20261105-001",
+  "reference_plan_sha256": "22cb43497e7ca2ec820a900060d4b2b582df0eb6745394e797900f6925eca66a",
+  "reference_normal_sha256": "44c88e7c4040a0051a1ee8c31d3085130cae834d9ce2725d2758ea48efe66dcb",
+  "reference_evaluation_sha256": "b09156352b05d80aa4dbeef39ed3b560c0422675a4af29ee75197084be3b7b3f",
+  "expected_rows": 96,
+  "expected_routes": {"admitted_seed": 29, "rejected_seed": 12, "passthrough": 55},
+  "expected_saved_input_rows": 41,
+  "expected_unique_receipts": 20,
+  "pass_condition": "96 actual dispatcher calls and exact complete child graph/native equality to frozen reference",
+  "fresh_scores": 0,
+  "new_model_calls": 0,
+  "original_expansion_replays": 0,
+  "threshold_changes": false,
+  "independent_test": false,
+  "full_photo_pipeline": false,
+  "retry_on_difference": false,
+  "host_exports": {
+    "document_id": "g3-unified-validation-20261105",
+    "root": ".runtime/jobs/g3-unified-axis-20261105-001",
+    "jobs": [
+      {"name": "rejected", "row_key": ["aframe01", 504, "base", 0.005]},
+      {"name": "admitted", "row_key": ["aframe01", 756, "base", 0.005]},
+      {"name": "cancel", "row_key": ["aframe01", 504, "base", 0.005]}
+    ],
+    "purpose": "Explicit G3 sample serialization only; no algorithm execution or inference selection"
+  }
+}

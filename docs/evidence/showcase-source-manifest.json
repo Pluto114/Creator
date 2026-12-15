@@ -1,0 +1,57 @@
+{
+  "schema": "creator-showcase-evidence-1",
+  "date": "2026-11-11",
+  "source_run": "g2-limited-synthetic-acceptance-20261110-001",
+  "catalog_sha256": "68f49aacfe63f1cd3d162a03bf4fd5980b17e1e8b4e6688ce6e7d6281fe58121",
+  "input_manifest_sha256": "d68117d10768ed2c39e56c546f26b807779a373308f9ee78bf0ca7da0bcdbe67",
+  "selection": "Predeclared repeat 0, plantstand01, 504, fine (0.0025), common-vs-base and native-vs-ransac; includes stronger-control limitation, no best-repeat selection.",
+  "files": [
+    {
+      "source": ".runtime/deliveries/g3-acceptance-viewer-20261110-001/examples/plantstand01-504-rep00-fine-common-vs-base.review.json",
+      "public_file": "docs/evidence/plantstand01-504-rep00-fine-common-vs-base.review.json",
+      "sha256": "29f251e0a7d338173ce74a6f66b0423b1fcb9b1e790061d72755b6751a8930e8",
+      "bytes": 1987,
+      "role": "unchanged_frozen_geometry",
+      "case": "plantstand01",
+      "process_res": 504,
+      "repeat": 0,
+      "fraction": 0.0025,
+      "representation": "common"
+    },
+    {
+      "source": ".runtime/deliveries/g3-acceptance-viewer-20261110-001/examples/plantstand01-504-rep00-fine-native-vs-ransac.review.json",
+      "public_file": "docs/evidence/plantstand01-504-rep00-fine-native-vs-ransac.review.json",
+      "sha256": "e06766558f46b66c42d4ab4f2bb340279bfa0fbef73df86251df69c46515926b",
+      "bytes": 2005,
+      "role": "unchanged_frozen_geometry",
+      "case": "plantstand01",
+      "process_res": 504,
+      "repeat": 0,
+      "fraction": 0.0025,
+      "representation": "native"
+    },
+    {
+      "source": "data/inputs/g2-novel-objects-scenes-v1-20261110/plantstand01/view_00.png",
+      "public_file": "docs/assets/showcase/plantstand01-view00.png",
+      "sha256": "cc5bdd45557274442c3a7fe1fba95f6edbdc19b24a52427b80cba379d0a848ae",
+      "bytes": 265906,
+      "role": "unchanged_original_synthetic_RGB",
+      "case": "plantstand01",
+      "view_id": "view_00",
+      "size_wh": [
+        640,
+        480
+      ]
+    }
+  ],
+  "source_normal_sha256": "fcd4445442f5cd2c24cd597fd2ff324f896d02b9d0ae1dc5d26d27a457a7dcde",
+  "source_decision_sha256": "724a11e0ed15ce0450cb09094ed9ccee67d6592b5006fa67e3946c1c1b7857a7",
+  "source_evaluation_sha256": "fee4515d0b17924941a4f42c18b34204acc571282e0294254c407cf152283c2c",
+  "new_model_calls": 0,
+  "new_score_calls": 0,
+  "GT_read": false,
+  "geometry_modified": false,
+  "quality_claim_source": "docs/G2-LIMITED-SYNTHETIC-ACCEPTANCE-2026-11-10.md",
+  "scope": "limited_synthetic_default_504",
+  "public_upload_done": false
+}

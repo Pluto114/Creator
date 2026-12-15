@@ -1,7 +1,9 @@
 """Small host settings, with no model arrays or process handles."""
 
 import bpy
-from bpy.props import StringProperty
+from bpy.props import EnumProperty, StringProperty
+
+from ..bridge import catalog
 
 ADDON_MODULE = __package__.split(".")[0]
 
@@ -29,11 +31,20 @@ class CreatorPreferences(bpy.types.AddonPreferences):
         layout.prop(self, "core_python")
         layout.prop(self, "project_root")
         layout.operator("creator.check_configuration", icon="CHECKMARK")
-        layout.label(text="Configuration scaffold only; reconstruction is not implemented.")
+        layout.label(text="Prepared photo tasks require fixture calibration and target marks.")
 
 
 class CreatorSceneProperties(bpy.types.PropertyGroup):
-    """Transient display feedback, not an authoritative core RunStatus."""
+    """Display feedback and persisted review identity; no core RunStatus."""
+
+    review_id: StringProperty(name="Saved review ID", default="")
+    review_status: StringProperty(name="Saved review status", default="No saved review loaded.")
+    prepared_job_folder: StringProperty(name="Prepared task folder", subtype="DIR_PATH", default="")
+    acceptance_sample: EnumProperty(
+        name="Acceptance example",
+        description="Choose a frozen synthetic comparison; these examples do not start a model",
+        items=catalog.enum_items,
+    )
 
     configuration_status: StringProperty(
         name="Configuration status",

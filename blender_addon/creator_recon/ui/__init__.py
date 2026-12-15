@@ -1,7 +1,11 @@
 """Blender panels only; photo ROI interaction is not implemented yet."""
 
+import json
+
 import bpy
 
+from ..bridge import job_runtime
+from ..importing import review
 from ..properties import ADDON_MODULE
 
 
@@ -17,9 +21,38 @@ class CREATOR_PT_reconstruction(bpy.types.Panel):
     def draw(self, context):
         layout = self.layout
         status = layout.box()
-        status.label(text="Scaffold: configuration only", icon="INFO")
-        status.label(text="Target: recover missing or broken thin rods.")
-        status.label(text="Reconstruction and refinement are not implemented.")
+        status.label(text="Research comparisons", icon="INFO")
+        status.label(text="Prepared photos require fixture + target marks.")
+        if context.scene is not None:
+            samples = status.box()
+            samples.label(text="G2 synthetic acceptance examples")
+            samples.prop(context.scene.creator_recon, "acceptance_sample", text="Example")
+            samples.operator("creator.import_acceptance_sample", icon="IMPORT")
+        status.operator("creator.import_saved_review", icon="IMPORT")
+        status.operator("creator.initialize_offline_document", icon="COPYDOWN")
+        row = status.row(align=True)
+        for mode, title in (("BOTH", "Both"), ("CANDIDATE", "Candidate"), ("CONTROL", "Control")):
+            row.operator("creator.compare_saved_review", text=title).mode = mode
+        status.operator("creator.withdraw_saved_review", icon="TRASH")
+        if context.scene is not None:
+            status.label(text=context.scene.creator_recon.review_status)
+            collection = review.current_collection(context.scene)
+            if collection is not None:
+                try:
+                    metadata = json.loads(collection.get("creator_review_metadata", "{}"))
+                    if metadata.get("schema") == "creator-acceptance-review-1":
+                        status.label(text="Scope: synthetic local rods, default 504")
+                        if not metadata.get("scope_applies_to_configuration"):
+                            status.label(text="756 sensitivity comparison", icon="INFO")
+                        passed = metadata.get("gate_status") == "PASSED_FIXED_BATCH"
+                        status.label(text="Frozen batch: " + ("passed" if passed else "failed"),
+                                     icon="CHECKMARK" if passed else "ERROR")
+                        status.label(text="Real photos remain unverified.")
+                    else:
+                        status.label(text="Historical research / unassessed task")
+                        status.label(text="No G2 sign-off for this record.")
+                except (TypeError, ValueError):
+                    status.label(text="Saved source details unavailable.", icon="ERROR")
 
         addon = context.preferences.addons.get(ADDON_MODULE)
         if addon is None:
@@ -28,6 +61,16 @@ class CREATOR_PT_reconstruction(bpy.types.Panel):
 
         layout.prop(addon.preferences, "core_python")
         layout.prop(addon.preferences, "project_root")
+        task = layout.box()
+        task.label(text="Prepared research task")
+        task.prop(context.scene.creator_recon, "prepared_job_folder")
+        task.operator("creator.submit_offline_job", icon="PLAY")
+        task.operator("creator.cancel_offline_job", icon="CANCEL")
+        task.label(text="Task: " + job_runtime.controller.status)
+        if job_runtime.controller.error:
+            task.label(text=str(job_runtime.controller.error)[:120], icon="ERROR")
+        task.operator("creator.import_job_result", icon="IMPORT")
+        task.operator("creator.restore_photo_job", icon="RECOVER_LAST")
         layout.operator("creator.check_configuration", icon="CHECKMARK")
         layout.label(text="Checking paths does not start a process.")
         if context.scene is not None:

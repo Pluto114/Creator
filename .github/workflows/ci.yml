@@ -1,110 +1,61 @@
-name: Scaffold checks
+name: Release candidate checks v3
 
 on:
   push:
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  scaffold:
+  candidate:
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 15
+    timeout-minutes: 45
+    env:
+      PYTHONHASHSEED: "0"
+      PYTHONDONTWRITEBYTECODE: "1"
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.11"
       - name: Canonical temporary directory
-        # Keep the same directory, but avoid Windows 8.3/long-path identity mismatch.
         run: python scripts/configure_ci_temp.py
-      - name: Install validation tools
-        # Historical replay entry points import the OpenCV image/GT helpers.
-        # Match the declared core dependency so fresh-process tests see a real environment.
-        run: python -m pip install "pytest>=8,<10" "ruff>=0.11,<1" "build>=1,<2" "numpy>=2,<3" "pillow>=10,<13" "opencv-python-headless>=4.10,<5" "scipy>=1.14,<2"
-      - name: Lint
-        run: python -m ruff check .
-      - name: Isolated entry points
-        run: python scripts/check_scaffold.py
-      - name: Core boundary tests
-        run: python -m pytest reconstruction/tests
-      - name: Camera and sampling diagnostics
-        run: python -m unittest discover -s tests -p test_native_diagnostics.py -v
-      - name: Straight-line geometry controls
-        run: python -m unittest discover -s tests -p test_line_controls.py -v
-      - name: Common point and curve readout controls
-        # Diagnostic visibility only: preserve patterns/order, stop at first failure, never retry.
+      - name: Install Linux Open3D runtime libraries
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libgl1 libgomp1 libglib2.0-0
+      - name: Install validation and build tools
         run: >-
-          python scripts/run_ci_unittests.py
-          "test_common_readout*.py" "test_mixed*.py" test_section_evidence.py
-          test_evidence_integration.py test_section_sampling_evidence.py "test_sampling*.py"
-          test_section_supported_evidence.py test_section_support_controls.py test_supported_integration.py
-          test_section_local_evidence.py test_ridge_local_evidence.py test_local_evidence_controls.py
-          test_local_integration.py test_section_context_evidence.py test_context_integration.py
-          "test_ridge*sampling*.py" "test_bundle*.py" test_ridge_bundle_evidence.py
-          test_ridge_plane_evidence.py test_consensus_integration.py test_ridge_fold_consensus.py
-          test_section_metric_grouping.py test_g1_base_support.py test_g1_object_pack.py
-          test_g1_object_rgb.py test_g1_object_point_patch.py test_g1_object_readout.py test_g1_object_robust_readout.py
-          "test_single_axis_readout*.py" "test_robust_axis_readout*.py"
-          test_fixture_single_axis_readout.py test_fixture_robust_axis_readout.py test_ci_unittest_runner.py
-          test_ci_temp_setup.py
-          "test_support_axis_readout*.py" test_fixture_support_axis_readout.py test_g1_object_support_readout.py
-          "test_independent_axis_readout*.py" test_fixture_independent_axis_readout.py test_g1_object_independent_readout.py
-          "test_guided_block_axis_readout*.py" test_fixture_guided_block_axis_readout.py test_g1_object_guided_block_readout.py
-          "test_context_block_axis_readout*.py" test_fixture_context_block_axis_readout.py test_g1_object_context_block_readout.py
-      - name: RGB observation and local evidence controls
-        run: |
-          python -m unittest discover -s tests -p test_rod_observations.py -v
-          python -m unittest discover -s tests -p test_rod_evidence*.py -v
-          python -m unittest discover -s tests -p test_rod_selected_boundary_patch.py -v
-          python -m unittest discover -s tests -p test_rod_foreground_axis_patch.py -v
-          python -m unittest discover -s tests -p test_rod_width_boundary_patch.py -v
-          python -m unittest discover -s tests -p test_rod_width_finite_patch.py -v
-          python -m unittest discover -s tests -p test_rod_junction_patch.py -v
-          python -m unittest discover -s tests -p test_raster_band_readout.py -v
-          python -m unittest discover -s tests -p test_camera_background.py -v
-          python -m unittest discover -s tests -p test_camera_all_view_validation.py -v
-          python -m unittest discover -s tests -p test_camera_training_groups.py -v
-          python -m unittest discover -s tests -p test_camera_training_audit.py -v
-          python -m unittest discover -s tests -p test_camera_native_sensitivity.py -v
-          python -m unittest discover -s tests -p test_camera_envelope_challenges.py -v
-          python -m unittest discover -s tests -p test_camera_evidence_challenges.py -v
-          python -m unittest discover -s tests -p "test_rod_validation_evidence*.py" -v
-          python -m unittest discover -s tests -p test_section_model_diagnostic.py -v
-          python -m unittest discover -s tests -p test_section_model_trainonly.py -v
-          python -m unittest discover -s tests -p test_heldout_view_pose.py -v
-          python -m unittest discover -s tests -p test_heldout_view_oracle.py -v
-          python -m unittest discover -s tests -p test_rod_heldout_views.py -v
-          python -m unittest discover -s tests -p "test_fixture*.py" -v
-          python -m unittest discover -s tests -p "test_rod_fixture*.py" -v
-          python -m unittest discover -s tests -p "test_rod_camera_envelope*.py" -v
-          python -m unittest discover -s tests -p "test_camera_bundle*.py" -v
-          python -m unittest discover -s tests -p test_camera_point_snapshot.py -v
-          python -m unittest discover -s tests -p test_heldout_metrics.py -v
-      - name: Photometric and correspondence controls
-        # Headless OpenCV also enables correspondence checks in the clean CI environment.
-        # The installed DA3 environment separately covers NumPy 1.26 compatibility.
-        run: |
-          python -m unittest discover -s tests -p test_rod_geometry_audit.py -v
-          python -m unittest discover -s tests -p test_rod_profile_controls.py -v
-          python -m unittest discover -s tests -p test_rod_multiview*.py -v
-          python -m unittest discover -s tests -p test_rod_identity*.py -v
-          python -m unittest discover -s tests -p test_rod_reference*.py -v
-          python -m unittest discover -s tests -p test_rod_height*.py -v
-          python -m unittest discover -s tests -p test_rod_candidate*.py -v
-          python -m unittest discover -s tests -p test_background_correspondences.py -v
-          python -m unittest discover -s tests -p "test_correspondence*.py" -v
-          python -m unittest discover -s tests -p test_track_image_controls.py -v
-      - name: Build Python distributions
-        run: |
-          python -m build reconstruction
-          python -m build backends/da3
-          python -m build experiments
-      - name: Package Blender add-on
-        run: python scripts/build_addon.py
+          python -m pip install "pytest>=8,<10" "ruff>=0.11,<1"
+          "build>=1,<2" "hatchling>=1.27,<2" "psutil>=5,<8"
+          "numpy>=2,<3" "pillow>=10,<13" "opencv-python-headless>=4.10,<5"
+          "scipy>=1.14,<2" "pydantic>=2,<3" "trimesh>=4.5,<5"
+          "imageio>=2.37,<3" "tqdm>=4.67,<5"
+          "open3d==0.19.0"
+      - name: Install CPU tensor and image preprocessing dependencies
+        # Analytic fixtures and installed-source contracts; no weights or inference.
+        run: python -m pip install "torch==2.10.0" "torchvision==0.25.0" --index-url https://download.pytorch.org/whl/cpu
+      - name: Install the fixed DA3 source for CPU preprocessing contracts
+        run: python -m pip install --no-deps "depth-anything-3 @ git+https://github.com/ByteDance-Seed/Depth-Anything-3.git@3d835ec1a5802d64a8b8b15f817a1ab54809bfe4"
+      - name: Prepare clean CI source snapshot without tracked data directory
+        run: python -c "import pathlib, shutil; p = pathlib.Path('data'); shutil.rmtree(p) if p.exists() else None"
+      - name: Verify source, tests and distributions
+        # The runner checks every exit code and stops at the first failure on both OSes.
+        run: python scripts/verify_g3_release_candidate_v3.py --root . --output .runtime/ci-candidate
+      - name: Preserve validation receipts and artifacts
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: creator-candidate-${{ matrix.os }}-${{ github.run_attempt }}
+          path: .runtime/ci-candidate/
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 14

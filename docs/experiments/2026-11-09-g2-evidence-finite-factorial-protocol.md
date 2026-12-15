@@ -1,0 +1,29 @@
+# G2 evidence selection / finite interval factorial development protocol
+
+Fixed before this run's output generation and scoring. This is a development study on previously seen data. The earlier candidate diagnostic influenced the hypotheses; it supplies no ground-truth-selected geometry to normal execution. No independent acceptance or stable promotion is authorized by this experiment.
+
+## Inventory and reference
+
+Three variants (`selection_only`, `finite_only`, `combined`) each cover both 504/756 processing resolutions, five cases r01/r02/r03/chair01/aframe01, parent and strategy tracks, all six existing arms and both existing scales. Every variant has 240 rows; all three have 720 rows. Both reference resolutions use their original sealed repeat 0. r01/r02/r03 belong to one source family. Upsampling to 756 adds no capture information.
+
+Reference geometry is the original 504/756 output, not the failed balanced selector. The sealed balanced run supplies its two saved candidate summaries only. Every summary is bound to its unchanged original row, original graph and saved normal hash. No new fitting, depth inference, RGB extraction, native reconstruction, reader regrouping or association search is performed. Unaffected routes retain their original geometry. Native state and geometry remain exact, including applicable empty outputs and base-native N/A.
+
+## Fixed algorithms
+
+Selection: audit both saved axes against the same original quantized measured bands. Preserve original raw maximum excess and excess RMS as the leading rank terms; next minimize the maximum normalized center residual `abs(x-(left+right)/2)/((right-left)/2+q)` and equal-view RMS of that residual, then negative prebridge length and coordinates. `q` is the existing half-pixel quantization allowance. The original wins exact ties. Training RMSE is not ranked. Before changing the legacy choice, both prebridge and final component counts must match and their ordered endpoints projected onto the original canonical axis must differ by at most the existing one voxel. If that guard fails, retain the legacy choice. This is an image-centering heuristic, not proof of physical identity or exact finite endpoints.
+
+Finite interval witness: retain only the intersection of an original finite segment, its original raw RGB cell support, and support from at least three distinct views on the same saved chain. In each view, support intervals connect consecutive integer measurement rows whose exact axis/row intersections have positive depth, original integer image rows, the original candidate band with its existing 1 pixel horizontal padding, and the same saved chain membership. No extra image-width clamp is introduced. Unknown or absent rows are not bridged. Witness intersections may lie outside the original segment; the final intersection can only remove geometry. Horizontal or numerically unresolved row projection contributes no longitudinal evidence. Insufficient evidence is an explicitly recorded geometric abstention, not an execution error or recovery success. Invalid inputs remain execution failures. Native segments are bound for provenance only and do not determine clipping. No axis change, gap bridging, hardcoded metric endpoint correction or case-specific rule is allowed.
+
+The combined variant applies selection followed by the same finite filter. It is compared with each single factor in addition to the original reference. Saved input and exact geometry reuse must be separately counted; a reused result is not a new fit or an independent run.
+
+## Execution and gates
+
+Freeze sources, config, protocol, original input inventory and source plan/normal hashes before normal execution. Normal execution cannot read GT, scores, evaluation files, generator targets or native-flow payloads. Preserve failed planned slots; no automatic retry or overwrite. Seal all ten case inventories and the complete 720-row normal before opening any evaluation source or truth.
+
+Use the unchanged physical metric policy (25 mm curve tolerance, 2 mm sampling, 25 mm gap guard) and comparison epsilon 1e-12. Each variant independently requires zero execution/scoring errors, all 240 native outputs exact, protection of original common outputs, and at least one recovery gain, false-length reduction or gap-false-length reduction. Protection uses the established clean-reference recall/false/gap rules. Also report *all* recall losses, including nonclean references, and finite segment/boundary changes; these diagnostics may disqualify a broad recommendation even if the declared gate passes. Never pool successful variants to hide a failed variant.
+
+Evaluate 720 same-slot common comparisons, 720 native exact checks, 1,080 within-factor method/control comparisons (180 per track and factor), 480 combined-versus-single-factor comparisons and corresponding finite diagnostics. Any scoring error anywhere in the 720-row batch blocks retention for all three variants. Empty predictions are scored as empty, not counted as success. Base-native N/A is excluded from applicable native scores. Control comparisons and finite diagnostics are explicitly separate from the declared retention gate. No result promotes G2 to formal GO, independent acceptance or stable release.
+
+## Audit and reporting
+
+Record actual elapsed times, transform/reuse counts and failed checks. Do not sum shared per-row timings as independent execution time. Hash existing source guards again at closure. Non-author review checks binding, equations, failure handling and evaluator arithmetic; DeepSeek provides isolated source-only review, independently verified by the root agent. Preserve first failures and correction logs. Report quality by factor and case, status of r01 and r02, and remaining independent-data and G3 work without inflating progress from test counts.

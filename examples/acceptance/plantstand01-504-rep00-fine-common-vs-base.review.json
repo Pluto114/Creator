@@ -1,0 +1,68 @@
+{
+  "schema": "creator-acceptance-review-1",
+  "run_id": "g2-limited-synthetic-acceptance-20261110-001",
+  "control_label": "same-batch strategy base",
+  "coordinate_space": "saved_method_coordinates_without_display_transform",
+  "source_normal_sha256": "fcd4445442f5cd2c24cd597fd2ff324f896d02b9d0ae1dc5d26d27a457a7dcde",
+  "source_decision_sha256": "724a11e0ed15ce0450cb09094ed9ccee67d6592b5006fa67e3946c1c1b7857a7",
+  "source_evaluation_sha256": "fee4515d0b17924941a4f42c18b34204acc571282e0294254c407cf152283c2c",
+  "case_id": "plantstand01",
+  "process_res": 504,
+  "repeat": 0,
+  "fraction": 0.0025,
+  "representation": "common",
+  "comparison": "base",
+  "acceptance_scope": "limited_synthetic_default_504",
+  "research_status": "G2_LIMITED_SYNTHETIC_RESEARCH_ONLY",
+  "gate_status": "PASSED_FIXED_BATCH",
+  "scope_applies_to_configuration": true,
+  "candidate": {
+    "state": "complete",
+    "segments": [
+      [
+        [
+          0.00240136186302435,
+          -0.5457128438688419,
+          -1.3307074151378513
+        ],
+        [
+          0.0014145301909576097,
+          -0.3234075320196643,
+          0.7745937024363008
+        ]
+      ]
+    ],
+    "geometry_sha256": "4bbfcd43a87f47f4a0610d8aa4e9ef8e0be9914f3aab2dad2f8063f97a4a8249"
+  },
+  "control": {
+    "state": "complete",
+    "segments": [
+      [
+        [
+          0.0030190905000334763,
+          -0.5461409218244512,
+          -1.3306023695021072
+        ],
+        [
+          0.00244206321338183,
+          -0.4433880666310135,
+          -0.36386652516570805
+        ]
+      ],
+      [
+        [
+          0.002432683365722806,
+          -0.44171777104787574,
+          -0.3481517831488925
+        ],
+        [
+          0.001762521939893792,
+          -0.32238026043547385,
+          0.7746184684971404
+        ]
+      ]
+    ],
+    "geometry_sha256": "4fe52ba501579aeb05610190d39b5a1d0651dd2b07590432ec6a658f4cf7a3df"
+  },
+  "row_key": "plantstand01 / 504 / rep-00 / baseline / 0.0025 / common / base"
+}

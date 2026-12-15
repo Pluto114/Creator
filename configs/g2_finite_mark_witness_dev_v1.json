@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-finite-mark-witness-dev-20261103-001",
+  "source_run_id": "g2-quantized-band-admission-dev-20261101-001",
+  "witness_version": "finite-mark-witness-1",
+  "expected_new_rows": 96,
+  "expected_cached_quantized_rows": 96,
+  "expected_cached_strict_rows": 96,
+  "planned_projection_context_restores": 8,
+  "planned_filter_calls": 96,
+  "new_native_scoring_calls": 0,
+  "new_admission_calls": 0,
+  "new_full_readouts": 0,
+  "new_context_searches": 0,
+  "new_finite_builds": 0,
+  "new_da3_calls": 0,
+  "new_annotations": 0,
+  "physical_deepseek_calls": 0,
+  "automatic_retry": false,
+  "scope": "previously_seen_legacy_and_historical_safe_pruned_graphs",
+  "filter_policy": "retain_whole_parent_segment_when_each_original_marked_view_has_at_least_one_marked_row_center_intersection_inside_its_original_quantized_band",
+  "normal_policy": "save_all_96_outputs_before_evaluation_and_preserve_native_fields_and_original_admission",
+  "evaluation_policy": "score_only_common_geometry_changed_vs_quantized_and_cache_all_native_scores",
+  "numeric_roundoff": 1e-12,
+  "representative_keys": [["chair01",756,"base",0.005],["aframe01",756,"base",0.005]],
+  "group_gates": {
+    "chair_756_coarse": "base_baseline_baseline_boundary_depth_ransac_single_span_all_preserve_R1_P1",
+    "aframe_756_coarse": "all_six_rows_have_zero_false_predicted_length_and_at_least_quantized_recovery"
+  },
+  "failure_policy": "any_execution_or_scoring_error_or_any_clean_recovery_loss_or_false_length_or_guarded_gap_increase_vs_either_control_or_no_recovery_gain_vs_strict_or_either_group_gate_failure_stops_route",
+  "independent_confirmation": false
+}

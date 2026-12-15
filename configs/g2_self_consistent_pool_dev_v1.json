@@ -1,0 +1,69 @@
+{
+  "run_id": "g2-self-consistent-pool-dev-20261105-001",
+  "method_version": "orthogonal-fixed-support-pool-1",
+  "maximum_iterations": 32,
+  "source_run_id": "g2-pool-fit-provenance-dev-20261105-001",
+  "source_plan_sha256": "f732202cda4a7592bc7d392a38c2c2a9e2b3ae02ef9d7f39a534d6eb24d14dd3",
+  "source_normal_sha256": "5fb243c7c9a878e308911279dee06af8ef5c8670771b03d20d739b7eb9b521a1",
+  "reference_normal_path": ".runtime/experiments/g2-unified-seed-axis-dev-20261105-001/normal.json",
+  "reference_normal_sha256": "c954f04f4fe6386978b7f04db08091710fc16bb085ed02ecd9cf1480a5879efb",
+  "method_run_ids": {
+    "legacy": "g2-compatible-legacy-regression-20261030-002",
+    "guard": "g2-all-assignment-identity-dev-20261029-001"
+  },
+  "method_plan_sha256": {
+    "legacy": "12b6b0fd107907b43ecf9eb700ec43bcf86c7a0caefcbd8bd66d46bbea489d90",
+    "guard": "3045d469e9756b41d3ee382e74a6e8cf96c21f67876749e31f720aee92e3d82f"
+  },
+  "original_method_sha256": "b33ce471de3fbe6b7387d78494c7675108a68793fa9d68711a5eb6a1f4c3072e",
+  "image_hypotheses": {
+    "minimum_rows": 52,
+    "minimum_y_span": 150.0,
+    "inlier_distance_px": 1.2,
+    "trials": 1024,
+    "seed": 19092027,
+    "deduplicate_separation_px": 1.0,
+    "maximum_models": 8
+  },
+  "expected_snapshots": 8,
+  "expected_frame_slots": 40,
+  "expected_unique_inputs": 20,
+  "expected_reused_inputs": 20,
+  "expected_unique_source_candidates": 3028,
+  "expected_slot_source_candidates": 6056,
+  "refine_pool_calls": 20,
+  "original_pool_recomputation_calls": 0,
+  "rng_enumeration_calls": 0,
+  "historical_ols_replay_calls": 0,
+  "save_all_frame_pools_before_native": true,
+  "native_requires_all_views_normalization_complete": true,
+  "native_requires_complete_cap8_candidate_change": true,
+  "cache_native_when_cap8_unchanged": true,
+  "expected_native_arm_slots": 16,
+  "maximum_rebuilt_legacy_arm_bundles": 8,
+  "maximum_rebuilt_guard_native_results": 8,
+  "native_policy": {
+    "legacy": ["all_assignment", "cylinder", "allfinite", "compatible_selector"],
+    "guard": "reconstruct_fixture_narrow_original_native_gates",
+    "guard_historical_expanded_selector": false
+  },
+  "unresolved_policy": {
+    "cycle": "preserve_original_fallback_and_normalization_incomplete",
+    "iteration_cap": "preserve_original_fallback_and_normalization_incomplete",
+    "support_shrinkage": "preserve_original_fallback_and_normalization_incomplete",
+    "degeneracy": "preserve_original_fallback_and_normalization_incomplete",
+    "snapshot_with_incomplete_or_error_view": "native_blocked_continue_full_40_slot_batch",
+    "resolved_merge_identity": "exact_original_observation_pair_set"
+  },
+  "common_rebuild": false,
+  "context_rebuild": false,
+  "boundary_rebuild": false,
+  "downstream_96_rerun": false,
+  "gt_read": false,
+  "new_models": 0,
+  "new_scores": 0,
+  "profiler": false,
+  "retry": false,
+  "post_result_budget_or_rule_tuning": false,
+  "scope": "40 original frame slots and 16 native arm slots; normalize retained source candidates only; identity remains conditional on the finite cap8 inventory, not physical uniqueness or quality acceptance"
+}

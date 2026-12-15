@@ -1,0 +1,38 @@
+{
+  "run_id": "g2-pool-fit-provenance-dev-20261105-001",
+  "method_version": "image-pool-fit-provenance-1",
+  "method_run_ids": {
+    "legacy": "g2-compatible-legacy-regression-20261030-002",
+    "guard": "g2-all-assignment-identity-dev-20261029-001"
+  },
+  "original_method_sha256": "b33ce471de3fbe6b7387d78494c7675108a68793fa9d68711a5eb6a1f4c3072e",
+  "require_refit_support": true,
+  "expected_frame_slots": 40,
+  "expected_unique_inputs": 20,
+  "expected_reused_inputs": 20,
+  "expected_unique_retained_candidates": 3028,
+  "expected_slot_retained_candidates": 6056,
+  "original_pool_recomputation_calls": 0,
+  "enumeration_calls": 20,
+  "validation_calls": 20,
+  "full_pool_comparisons": 40,
+  "image_hypotheses": {
+    "minimum_rows": 52,
+    "minimum_y_span": 150.0,
+    "inlier_distance_px": 1.2,
+    "trials": 1024,
+    "seed": 19092027,
+    "deduplicate_separation_px": 1.0,
+    "maximum_models": 8
+  },
+  "new_models": 0,
+  "new_scores": 0,
+  "downstream_96_rerun": false,
+  "profiler": false,
+  "retry": false,
+  "scope": "40 original frame slots; deterministic retained-fit-lineage reconstruction only; not original 50-configuration photo pipeline or 96-row quality experiment",
+  "method_plan_sha256": {
+    "legacy": "12b6b0fd107907b43ecf9eb700ec43bcf86c7a0caefcbd8bd66d46bbea489d90",
+    "guard": "3045d469e9756b41d3ee382e74a6e8cf96c21f67876749e31f720aee92e3d82f"
+  }
+}

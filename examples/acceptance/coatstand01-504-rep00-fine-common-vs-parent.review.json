@@ -1,0 +1,80 @@
+{
+  "schema": "creator-acceptance-review-1",
+  "run_id": "g2-limited-synthetic-acceptance-20261110-001",
+  "control_label": "same-batch baseline parent",
+  "coordinate_space": "saved_method_coordinates_without_display_transform",
+  "source_normal_sha256": "fcd4445442f5cd2c24cd597fd2ff324f896d02b9d0ae1dc5d26d27a457a7dcde",
+  "source_decision_sha256": "724a11e0ed15ce0450cb09094ed9ccee67d6592b5006fa67e3946c1c1b7857a7",
+  "source_evaluation_sha256": "fee4515d0b17924941a4f42c18b34204acc571282e0294254c407cf152283c2c",
+  "case_id": "coatstand01",
+  "process_res": 504,
+  "repeat": 0,
+  "fraction": 0.0025,
+  "representation": "common",
+  "comparison": "parent",
+  "acceptance_scope": "limited_synthetic_default_504",
+  "research_status": "G2_LIMITED_SYNTHETIC_RESEARCH_ONLY",
+  "gate_status": "PASSED_FIXED_BATCH",
+  "scope_applies_to_configuration": true,
+  "candidate": {
+    "state": "complete",
+    "segments": [
+      [
+        [
+          0.004393385852436429,
+          -0.0011295073250983207,
+          -1.2579037366211379
+        ],
+        [
+          0.0010886830744489743,
+          -0.0005870980720962522,
+          0.8568370436828094
+        ]
+      ],
+      [
+        [
+          0.0010615790626453763,
+          -0.0005826494218594821,
+          0.8741814050131849
+        ],
+        [
+          0.0007901171479442488,
+          -0.000538093688934774,
+          1.0478949338490433
+        ]
+      ]
+    ],
+    "geometry_sha256": "32975cd969e9ce1ceb66ffa28f374325d503b5433627ccb0ea24382f027528b8"
+  },
+  "control": {
+    "state": "complete",
+    "segments": [
+      [
+        [
+          0.004393385852436429,
+          -0.0011295073250983207,
+          -1.2579037366211379
+        ],
+        [
+          0.0010886830744489743,
+          -0.0005870980720962522,
+          0.8568370436828094
+        ]
+      ],
+      [
+        [
+          0.0010615790626453763,
+          -0.0005826494218594821,
+          0.8741814050131849
+        ],
+        [
+          0.0007901171479442488,
+          -0.000538093688934774,
+          1.0478949338490433
+        ]
+      ]
+    ],
+    "geometry_sha256": "32975cd969e9ce1ceb66ffa28f374325d503b5433627ccb0ea24382f027528b8"
+  },
+  "row_key": "coatstand01 / 504 / rep-00 / baseline / 0.0025 / common / parent"
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-seed-anchored-bracketed-axis-dev-20261104-003",
+  "source_run_id": "g2-seed-anchored-axis-dev-20261104-002",
+  "expected_new_rows": 96,
+  "expected_cached_quantized_rows": 96,
+  "expected_cached_strict_rows": 96,
+  "new_native_scoring_calls": 0,
+  "new_full_readouts": 0,
+  "new_context_searches": 0,
+  "new_finite_builds": 0,
+  "new_da3_calls": 0,
+  "new_annotations": 0,
+  "physical_deepseek_calls": 0,
+  "automatic_retry": false,
+  "scope": "previously_seen_legacy_and_historical_safe_pruned_graphs",
+  "normal_policy": "Restore all96 normal graphs before GT; use cached002 axes and RGB clipping, no fit/clip/selection/context recovery.",
+  "evaluation_policy": "Reuse002 exact matching geometry scores; score changed common geometry; compare original96quantized+96strict controls unchanged.",
+  "numeric_roundoff": 1e-12,
+  "representative_keys": [
+    [
+      "chair01",
+      756,
+      "base",
+      0.005
+    ],
+    [
+      "aframe01",
+      756,
+      "base",
+      0.005
+    ]
+  ],
+  "group_gates": {
+    "chair_756_coarse": "base_baseline_baseline_boundary_depth_ransac_single_span_all_preserve_R1_P1",
+    "aframe_756_coarse": "all_six_rows_have_zero_false_predicted_length_and_at_least_quantized_recovery"
+  },
+  "failure_policy": "any_execution_or_scoring_error_or_any_clean_recovery_loss_or_false_length_or_guarded_gap_increase_vs_either_control_or_no_recovery_gain_vs_strict_or_either_group_gate_failure_stops_route",
+  "independent_confirmation": false,
+  "method_version": "seed-anchored-bracketed-axis-1",
+  "planned_rebuild_calls": 96,
+  "expected_bridge_calls": 29,
+  "new_seed_axis_fits": 0,
+  "new_context_restores": 0,
+  "new_admission_calls": 0,
+  "bridge_policy": "Restore the original unchanged bracketed 1v within-occupancy RGB hole handling on cached seed-anchored output."
+}

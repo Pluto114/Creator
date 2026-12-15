@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-native-stroke-identity-dev-20261028-001",
+  "source_run_id": "g2-mark-admission-dev-20261027-001",
+  "source_track": "mark_admission",
+  "scene_run_id": "g2-independent-scenes-v1-20261022",
+  "cases": ["basket01", "truss01"],
+  "resolutions": [504, 756],
+  "arms": ["base", "baseline", "cylinder_support", "depth_tls_single_span", "depth_ransac_single_span", "baseline_boundary"],
+  "scales": [0.0025, 0.005],
+  "expected_rows": 96,
+  "expected_cached_rows": 48,
+  "expected_new_track_rows": 48,
+  "method_source": ".runtime/experiments/g1-object-rgb-v1-20261006/method_config.json",
+  "identity_version": "retained-native-stroke-identity-1",
+  "identity_policy": {
+    "version": "retained-native-stroke-identity-1",
+    "minimum_marked_views": 2,
+    "minimum_distinct_rows_per_view": 2,
+    "acceptance": "one_fully_supported_finite_proposal_and_no_unresolved_rival",
+    "scope": "stored_best_and_support_competitors_only_not_all_unique_lines_or_full_image_pool",
+    "finite_and_leave_one_out_gates": "unchanged_before_identity_selection",
+    "mark_support_policy": "existing_finite_projection_and_selected_measured_row_membership",
+    "anchors_used_as_3d_correspondences": false,
+    "geometry_changed": false
+  },
+  "admission_version": "measured-band-admission-1",
+  "admission_policy": {
+    "version": "measured-band-admission-1",
+    "numerical_eps_factor": 64,
+    "acceptance": "selected_actual_axis_inside_every_original_enclosing_mark_band",
+    "scope": "infinite_selected_axis_consistency_not_finite_segment_mark_coverage_or_target_identity",
+    "geometric_tolerance_px": 0.0,
+    "native_geometry_changed": false,
+    "axis_refitted": false,
+    "alternative_axis_selected": false,
+    "new_annotations": 0
+  },
+  "boundary_policy": {
+    "method": "baseline_boundary", "version": "boundary-patch-1", "minimum_boundary_views": 4,
+    "horizontal_boundary_padding_px": 0.0, "axis_policy": "unchanged_native_baseline_axis",
+    "extent_policy": "outer_intersection_only", "interior_policy": "preserve_original_components_and_gaps",
+    "base_point_suppression": false,
+    "input_context": "shared_rgb_foreground_strokes_all_admissible_same_chain_assignments"
+  },
+  "physical_policy": {
+    "curve_tolerance_m": 0.025, "curve_spacing_m": 0.002, "gap_endpoint_guard_m": 0.025,
+    "endpoint_numeric_relative_tolerance": 1e-10, "coordinate_policy": "declared_fixture_world_m_no_alignment"
+  },
+  "planned_bundle_build_calls": 8,
+  "planned_identity_calls": 8,
+  "planned_boundary_calls": 4,
+  "planned_context_restores": 4,
+  "maximum_new_full_readouts": 24,
+  "maximum_new_admission_calls": 24,
+  "cache_rule": "exact_native_segment_equality_with_same_snapshot_context_and_policies",
+  "single_changed_factor": "Select original stored native finite explanations using all unchanged RGB stroke marks, with original finite/LOO/cylinder gates; retain the admitted common reader from 2026-10-27",
+  "proposal_scope": "Use each original saved baseline/cylinder proposal selected plus all saved alternatives; neither full unique-hypothesis nor full image-pool uniqueness is claimed",
+  "finite_build_policy": "Build every retained candidate before consulting marks; preserve full finite gate audits and count completed proposal builds; only one fully supported finite candidate with no unresolved rival may be emitted",
+  "reader_policy": "Restore original safe context including measured memberships without pair search; unchanged native segments reuse their exact parent graph; changed baseline/cylinder/boundary use the original full reader then unchanged mark admission",
+  "failure_policy": "Keep 48 parent rows plus all 48 intervention rows; explicit native/reader errors remain unavailable, while rejected or unresolved native outputs are complete empty abstentions with original source states",
+  "cost_policy": {
+    "automatic_retry": false, "new_annotations": 0, "new_da3_calls": 0, "new_rgb_calibrations": 0,
+    "new_image_pool_searches": 0, "new_association_searches": 0, "new_context_searches": 0,
+    "new_tls_ransac_refits": 0
+  },
+  "evaluation_policy": "Independent evaluation only after all normal rows and manifest are written; original 25 mm curve tolerance and 2 mm sampling, no previous evaluation input",
+  "development_run": true,
+  "independent_confirmation": false,
+  "blind_evaluation": false
+}

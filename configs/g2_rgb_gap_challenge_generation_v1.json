@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-rgb-gap-scenes-v1-20261030",
+  "blender": "D:/CloudMusic/steam/steamapps/common/Blender/blender.exe",
+  "declared_cad": "configs/rod_fixture_cad_v1.json",
+  "declared_cad_sha256": "98e4a41d83758e171aa72984258df7ade444570226a7234f0cc01d9c3d38bebd",
+  "scope": "Predeclared fresh RGB challenge for the unchanged compatible-view-extension-1 method. One finite broken-rod family under clean and nearby-continuous-rod conditions; same renderer, acquisition, metric fixture and author. Not two independent objects, externally authored data, real capture or a universal generalization test.",
+  "generator": {
+    "size_wh": [
+      640,
+      480
+    ],
+    "angles_degrees": [
+      -32,
+      -14,
+      3,
+      19,
+      35
+    ],
+    "camera_radius_m": 5.8,
+    "camera_height_m": 0.12,
+    "camera_lens_mm": 49,
+    "render_samples": 48,
+    "brick_axes": "XZ",
+    "exposure": -2,
+    "independent_probes": true,
+    "guide_xyxy": [
+      [
+        319.5,
+        20
+      ],
+      [
+        319.5,
+        459
+      ]
+    ],
+    "guide_source": "fixed_screen_coordinates_independent_of_target_geometry",
+    "render_case_isolation": true,
+    "camera_heights_m": [
+      0.12,
+      0.75,
+      -0.45,
+      0.62,
+      -0.32
+    ]
+  },
+  "selection_policy": "Retain both fixed conditions regardless of annotation, calibration, image-candidate extraction, association, inference or geometric success. No seed/layout/view changes after rendering and no score-based rerender.",
+  "local_domain_policy": "The requested local target is exactly both declared finite target.segments including all four endpoints. target.endpoints is only the envelope required by the existing renderer interface; it is not a contiguous target truth segment. gap_segment is the true open interval between the two pieces. Score all returned local geometry, including wrong-member output on the neighboring continuous rod.",
+  "annotation_policy": {
+    "view_ids": [
+      "view_00",
+      "view_03"
+    ],
+    "points_per_view": 3,
+    "source": "Assistant visual inspection of published input RGB only; interior membership points, not endpoints or GT projections",
+    "missing_visibility": "Record unavailable; do not replace views, conditions or coordinates after method/support/score results",
+    "operation_timing": "Record actual time from first RGB inspection to saved initial coordinates, including any RGB-only revisions",
+    "piece_coverage": "At least one interior mark on each visually identifiable target piece in each selected view; otherwise record unavailable"
+  },
+  "cases": [
+    {
+      "acquisition_kind": "controlled_synthetic_test",
+      "independent_capture": false,
+      "split": "test",
+      "occluder": false,
+      "lens_by_view_mm": [
+        49,
+        49,
+        49,
+        49,
+        49
+      ],
+      "object_group_id": "synthetic-broken-upright-v1",
+      "source_asset_id": "procedural-broken-upright-two-conditions-v1",
+      "reference_seed": 26103001,
+      "target": {
+        "present": true,
+        "endpoints": [
+          [
+            0,
+            0,
+            -0.7
+          ],
+          [
+            0,
+            0,
+            0.7
+          ]
+        ],
+        "segments": [
+          [
+            [
+              0,
+              0,
+              -0.7
+            ],
+            [
+              0,
+              0,
+              -0.18
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0.18
+            ],
+            [
+              0,
+              0,
+              0.7
+            ]
+          ]
+        ],
+        "radius": 0.01,
+        "material": "matte"
+      },
+      "gap_segment": [
+        [
+          0,
+          0,
+          -0.18
+        ],
+        [
+          0,
+          0,
+          0.18
+        ]
+      ],
+      "case_id": "gap01",
+      "capture_session_id": "synthetic-g2-20261030-gap01",
+      "label": "broken_upright_clean",
+      "distractors": []
+    },
+    {
+      "acquisition_kind": "controlled_synthetic_test",
+      "independent_capture": false,
+      "split": "test",
+      "occluder": false,
+      "lens_by_view_mm": [
+        49,
+        49,
+        49,
+        49,
+        49
+      ],
+      "object_group_id": "synthetic-broken-upright-v1",
+      "source_asset_id": "procedural-broken-upright-two-conditions-v1",
+      "reference_seed": 26103001,
+      "target": {
+        "present": true,
+        "endpoints": [
+          [
+            0,
+            0,
+            -0.7
+          ],
+          [
+            0,
+            0,
+            0.7
+          ]
+        ],
+        "segments": [
+          [
+            [
+              0,
+              0,
+              -0.7
+            ],
+            [
+              0,
+              0,
+              -0.18
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0.18
+            ],
+            [
+              0,
+              0,
+              0.7
+            ]
+          ]
+        ],
+        "radius": 0.01,
+        "material": "matte"
+      },
+      "gap_segment": [
+        [
+          0,
+          0,
+          -0.18
+        ],
+        [
+          0,
+          0,
+          0.18
+        ]
+      ],
+      "case_id": "gap02",
+      "capture_session_id": "synthetic-g2-20261030-gap02",
+      "label": "broken_upright_nearby_continuous_rod",
+      "distractors": [
+        {
+          "endpoints": [
+            [
+              0.05,
+              0,
+              -0.85
+            ],
+            [
+              0.05,
+              0,
+              0.85
+            ]
+          ],
+          "radius": 0.01,
+          "role": "nearby_continuous_non_target_rod"
+        }
+      ]
+    }
+  ],
+  "generation_checks": {
+    "full_raster_gt_arrays": false,
+    "sparse_independent_ray_probes": true,
+    "all_10_rgb_required": true
+  },
+  "seed_disclosure": "Both conditions use the same frozen reference seed. The fixture renderer removes the legacy random reference textures. Only the declared neighboring cylinder differs between conditions; no asserted independent random background.",
+  "object_family_count": 1,
+  "condition_count": 2,
+  "confirmation_method_version": "compatible-view-extension-1",
+  "execution_policy": {
+    "automatic_retry": false,
+    "render_after_direct_source_freeze": true,
+    "normal_must_not_read_generation_or_truth": true,
+    "downstream_order": "generation freeze -> render -> RGB-only annotation freeze -> method/input freeze -> complete normal and failures -> evaluate",
+    "new_input_cost": {
+      "rgb_frames": 10,
+      "rgb_calibration_calls": 2,
+      "rgb_evidence_extractions": 2,
+      "rgb_only_marks": 12,
+      "planned_resolutions": [
+        504,
+        756
+      ],
+      "planned_da3_calls": 4,
+      "planned_base_snapshots": 4,
+      "planned_method_rows": 48
+    },
+    "cost_scope": "Counts are planned for a later full RGB-to-readout execution, not evidence of execution by this generation declaration."
+  }
+}

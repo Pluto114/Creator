@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "protocol_id": "g2-readout-diagnostic-development-v1",
+  "source_run_id": "g2-resolution-dev-20261018-002",
+  "source_inference_run_id": "g2-resolution-dev-20261018-001",
+  "reference_run_id": "g1-stable-replay-20261017-001",
+  "upstream_run_id": "g1-end-to-end-20261013-001",
+  "reference_repeat": 0,
+  "cases": ["chair01", "aframe01"],
+  "resolutions": [504, 756],
+  "cached_arms": ["base", "baseline", "baseline_boundary"],
+  "patch_arms": ["baseline", "baseline_boundary"],
+  "scales": [0.0025, 0.005],
+  "fixed_sampling_fraction": 0.0025,
+  "coarse_reader_fraction": 0.005,
+  "interventions": ["native_only", "matched_base_fixed_fine_sampling"],
+  "expected_rows": 48,
+  "expected_cached_rows": 24,
+  "expected_fresh_readouts": 24,
+  "planned_new_da3_calls": 0,
+  "scope": "Posthoc mechanism diagnostic on two previously seen synthetic development objects, not independent confirmation or a new deployable method.",
+  "question": "Does coarse-scale degradation depend on matched base-point presence, patch sampling spacing/grid, or boundary refinement?",
+  "factor_policy": {
+    "native_only": "Remove all supported base points at the reader input; preserve this snapshot's native segments, RGB context, reader scale, origin, sample spacing and thresholds. The reader still regenerates hypotheses, fits TLS axes, ranks and reads occupancy. Diagnostic only, never advertise as full-candidate method performance or uniquely attribute effects to base noise.",
+    "matched_base_fixed_fine_sampling": "At coarse reader fraction 0.005 only, retain the same supported base points, native segments, context, origin and reader policy; use sample voxel fraction 0.0025 (sample step = camera span * 0.0025 / 2). Only the curve sampler spacing setting changes versus the cached coarse row; ceil/linspace can change sample count and grid phase, so this is not density alone or a guaranteed nested point set.",
+    "boundary_refinement_ablation": "Compare the cached baseline and baseline_boundary generated from the same matched snapshot at each object/resolution/scale. Removing the final boundary refinement is the single method-component ablation; reuse normal geometry, do not fit new patches or choose winners.",
+    "no_cross_snapshot_patch_binding": true,
+    "no_threshold_tuning": true,
+    "no_additional_scale_sweep": true,
+    "no_new_annotations": true
+  },
+  "physical_policy": {
+    "curve_tolerance_m": 0.025,
+    "curve_spacing_m": 0.002,
+    "gap_endpoint_guard_m": 0.025,
+    "endpoint_numeric_relative_tolerance": 1e-10,
+    "coordinate_policy": "declared_fixture_world_m_no_alignment"
+  },
+  "execution_policy": {
+    "order": "freeze -> normal complete inventory including explicit failures -> evaluate",
+    "normal_gt_access": false,
+    "cached_source": "Normal geometry only, no previous evaluation metrics as method inputs",
+    "source_identity": "Hash direct files and imported project sources; preserve original runs without recursive ancestry audit",
+    "model_calls": 0,
+    "native_reconstruction_calls": 0,
+    "context": "Rebuild only from saved allowed RGB evidence, exported cameras and original anchors; require saved context SHA match",
+    "retry": false,
+    "failure": "Keep every planned row; missing metrics null and explicit reason; no automatic fallback or score-based selection"
+  },
+  "reporting_policy": {
+    "tracks": ["reader_geometry_diagnostic", "unchanged_native_geometry"],
+    "cached_rows": "24 cached normal rows separately identified; their historic costs are not zero",
+    "new_rows": "16 native_only plus 8 coarse matched_base_fixed_fine_sampling",
+    "reader_coupling": "Original scale changes both reader policy distances and curve sampling; this diagnostic separates only the declared factors, not every internal reader mechanism",
+    "causality_limit": "Use paired interventions for these saved objects only; unchanged native patch alone does not imply reader implementation bug",
+    "result_inventory": "Publish all 48 rows, selected candidate/source/model, false length, endpoints, empties and failures",
+    "gate": "No automatic G2 acceptance; independent object testing remains pending"
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "run_id": "g2-unified-seed-axis-dev-20261105-001",
+  "identity": {
+    "run_id": "g2-unified-seed-axis-dev-20261105-001",
+    "artifacts_sha256": {
+      "plan.json": "49c5bfaa94fa72cc26d0dde99cc24d71057141670ce56262db8f3f044905a1eb",
+      "normal.json": "c954f04f4fe6386978b7f04db08091710fc16bb085ed02ecd9cf1480a5879efb",
+      "manifest.json": "2f6efcb27cad3c1c1db1b5a4b1d294dbad62c693446ca0a6931488758ce57460",
+      "comparison.json": "a8493e6e3f1777905348f45163817c8069961a0764b3e0a15888604108634283",
+      "post-score-cache-001/evaluation-cache-continuation.json": "e3219657ae4bbcafa0c52e02209da7bdecdb0651d9d73f1e477ad4061cd236f8",
+      "post-score-cache-001/receipt.json": "63834bfcaa6248c374e12688ff6c64768c5e175c2c3a9abd6406602eecff9c2b"
+    },
+    "input_source_identities": {
+      "quantized": {
+        "run_id": "g2-quantized-band-admission-dev-20261101-001",
+        "plan_sha256": "e54c77ed406988e84aed85fde205b413a0a99a980664773ce9d730e46032eeee",
+        "normal_sha256": "e1f3d5dc45b43f28eaaf62f81d57c80cbb994f3b470085592799e3e3fc29940d"
+      },
+      "live_inputs": {
+        "run_id": "g2-live-seed-axis-dev-20261105-002",
+        "plan_sha256": "1574223eabdf8060d1bcf8f20f964193cf8b54a4fcefd7a60f267e2a81fa4f00"
+      },
+      "rejected_inputs": {
+        "run_id": "g2-rejected-seed-axis-dev-20261105-001",
+        "plan_sha256": "22cb43497e7ca2ec820a900060d4b2b582df0eb6745394e797900f6925eca66a",
+        "normal_sha256": "44c88e7c4040a0051a1ee8c31d3085130cae834d9ce2725d2758ea48efe66dcb",
+        "reference_normal_opened": false
+      }
+    },
+    "reference_evaluation_sha256": "b09156352b05d80aa4dbeef39ed3b560c0422675a4af29ee75197084be3b7b3f",
+    "selected_frozen_source_sha256": {
+      "experiments/src/creator_eval/unified_seed_axis.py": "89c926c28cd7326081d4dafee633c971c5d6762609c1e87e37caa8e5c6d44173",
+      "tests/test_g2_unified_seed_axis.py": "b724c7653a2ecaedb52c0c6961d294da86c5c34b7158ed3a45c65160a617680d",
+      "scripts/g2_unified_seed_inputs.py": "0688d588c8249df1019fd0c1a872131f5e75158e80215bd506d2232310aed943",
+      "scripts/run_g2_unified_seed_axis.py": "3ca91fae60126a873660c8f8ebd92341b07fcb1a1402ad826a9d829f8b3689ec",
+      "experiments/src/creator_eval/offline_axis_job.py": "2a7249b09fdbb684536ba0055aad57c1f4bdc2b831b7f25592d40104bc072634",
+      "scripts/prepare_offline_axis_job.py": "adb5caf633a5b61085dd8916c18361a8edee1f067dee454c635bda1a55256129",
+      "scripts/run_offline_axis_job.py": "7d10c52e98c912885db246a244f40f622ff42e8ace33d215416375e4a1eb91bb",
+      "blender_addon/creator_recon/bridge/job_controller.py": "f354a46bc3752f243f5b3b565db3872d0cc3989312f81456786c35800f524e33",
+      "tests/test_g3_offline_axis_job.py": "01427b740429a90b68dc0d5a44f3009c61597f118f1123a8bd8717002c536414",
+      "tests/test_g3_host_job_controller.py": "ebc6ec572441eee00a1bcb0352ad6b906316d22cf369f0eefe0195930fc1661f",
+      "scripts/verify_g3_unified_axis_blender.py": "4d7effa59ce326d57fcf6066c46203acdc3b8af97dd59e109e2dab95fa0d8710"
+    },
+    "frozen_source_files": 174,
+    "direct_input_files": 112,
+    "continuation_script_sha256": "60815110b0c0c5b84410dbd8c9f259313384a8c04704c10c55a0af8b17afdb1e"
+  },
+  "summary": {
+    "graphical_comparison_passed": true,
+    "exact_complete_graph_and_native_matches": 96,
+    "graphical_mismatches": [],
+    "normal_rows": 96,
+    "normal_failed_rows": 0,
+    "compare_command_exit_code": 1,
+    "original_compare_failure": "PermissionError: Normal RGB inference cannot read target/camera truth, staging or scores",
+    "original_compare_retried": false,
+    "original_evaluation_json_created": false,
+    "independent_score_cache_continuation_completed": true,
+    "cached_common_scores": 96,
+    "cached_native_scores": 96,
+    "fresh_common_scoring_calls": 0,
+    "fresh_native_scoring_calls": 0,
+    "new_model_calls": 0,
+    "original_expansion_replays": 0,
+    "normal_gt_read": false,
+    "continuation_gt_read": false,
+    "independent_test": false,
+    "full_photo_pipeline": false,
+    "reference_quality_summary": {
+      "new_rows": 96,
+      "cached_current_rows": 96,
+      "cached_quantized_rows": 96,
+      "cached_historical_rows": 48,
+      "failed_rows": 0,
+      "scoring_errors": 0,
+      "fresh_common_scoring_calls": 12,
+      "cached_common_scores": 84,
+      "cached_native_scores": 96,
+      "fresh_native_scoring_calls": 0,
+      "protection_counts": {
+        "current": {
+          "clean_recovery_loss": 0,
+          "false_length_increase": 0,
+          "guarded_gap_increase": 0,
+          "recovery_gain": 12
+        },
+        "quantized": {
+          "clean_recovery_loss": 0,
+          "false_length_increase": 0,
+          "guarded_gap_increase": 0,
+          "recovery_gain": 18
+        },
+        "historical": {
+          "clean_recovery_loss": 4,
+          "false_length_increase": 0,
+          "guarded_gap_increase": 0,
+          "recovery_gain": 9
+        }
+      },
+      "rejected_seed_status_counts": {
+        "current_row_bypassed": 84,
+        "recovered": 12
+      },
+      "development_route_passed": true,
+      "route_stopped": false,
+      "stable_promotion_blocked": true,
+      "new_model_calls": 0,
+      "new_da3_calls": 0,
+      "new_annotations": 0,
+      "new_rgb_calibrations": 0,
+      "context_search_calls": 0,
+      "native_refit_calls": 0,
+      "physical_deepseek_calls": 0,
+      "independent_test": false,
+      "full_photo_pipeline": false
+    }
+  },
+  "actual_commands": [
+    {
+      "stage": "freeze",
+      "command": ". .\\scripts\\Enter-CreatorEnvironment.ps1\n& .\\backends\\da3\\.venv\\Scripts\\python.exe scripts\\run_g2_unified_seed_axis.py freeze",
+      "executions": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 10.316411899999366,
+      "elapsed_scope": "internal stage timer; excludes interpreter startup"
+    },
+    {
+      "stage": "normal",
+      "command": ". .\\scripts\\Enter-CreatorEnvironment.ps1\n& .\\backends\\da3\\.venv\\Scripts\\python.exe scripts\\run_g2_unified_seed_axis.py normal",
+      "executions": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 1427.5000423000001,
+      "elapsed_scope": "internal stage timer; excludes interpreter startup"
+    },
+    {
+      "stage": "compare",
+      "command": ". .\\scripts\\Enter-CreatorEnvironment.ps1\n& .\\backends\\da3\\.venv\\Scripts\\python.exe scripts\\run_g2_unified_seed_axis.py compare",
+      "executions": 1,
+      "exit_code": 1,
+      "elapsed_seconds": 1.4262753999992128,
+      "elapsed_scope": "internal timer; compare time stops after graphical comparison and before failed score-cache read"
+    },
+    {
+      "stage": "independent_post_score_cache_continuation",
+      "command": ". .\\scripts\\Enter-CreatorEnvironment.ps1\n& .\\backends\\da3\\.venv\\Scripts\\python.exe scripts\\cache_g2_unified_seed_scores.py",
+      "executions": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 3.0524530000002414,
+      "algorithm_calls": 0,
+      "new_scoring_calls": 0,
+      "elapsed_scope": "continuation internal timer; excludes interpreter startup"
+    }
+  ],
+  "normal_call_counts": {
+    "dispatcher_calls": 96,
+    "live_calls": 84,
+    "selection_calls": 84,
+    "rejected_calls": 12,
+    "admission_calls": 82,
+    "seed_axis_fit_calls": 41,
+    "rgb_clip_calls": 41,
+    "bridge_calls": 41,
+    "failed_rows": 0
+  },
+  "recovery_counts": {
+    "input_recovery_calls": 96,
+    "passthrough_input_calls": 55,
+    "row_member_context_restores": 4,
+    "base_snapshot_loads": 4,
+    "direct_base_support_vote_calls": 4,
+    "base_chain_mask_calls": 4,
+    "raw_frame_admission_loads": 4,
+    "saved_seed_actual_loads": 20,
+    "native_curve_sample_calls": 20,
+    "curve_chain_mask_calls": 20,
+    "bound_assignment_grouping_calls": 20,
+    "local_context_cache_hits": 21
+  },
+  "routes": {
+    "passthrough": 55,
+    "rejected_seed": 12,
+    "admitted_seed": 29
+  },
+  "input_inventory": {
+    "rows": 96,
+    "routes": {
+      "passthrough": 55,
+      "rejected_seed": 12,
+      "admitted_seed": 29
+    },
+    "references": 41,
+    "unique_receipts": 20
+  },
+  "host_exports": [
+    {
+      "name": "rejected",
+      "row_key": [
+        "aframe01",
+        504,
+        "base",
+        0.005
+      ],
+      "error": null,
+      "path": ".runtime/jobs/g3-unified-axis-20261105-001/rejected",
+      "job_id": "c41fbf973d2149d68ce307c09c7eab15",
+      "route": "rejected_seed",
+      "request_sha256": "2c35ce67e792d3babe48d11d396e780b63e42ddd9e283531e9860a38c24aef65"
+    },
+    {
+      "name": "cancel",
+      "row_key": [
+        "aframe01",
+        504,
+        "base",
+        0.005
+      ],
+      "error": null,
+      "path": ".runtime/jobs/g3-unified-axis-20261105-001/cancel",
+      "job_id": "a50339b172cd46a3ad25f14006d8c3c8",
+      "route": "rejected_seed",
+      "request_sha256": "9bcc156134cfb567a8acdad352db36766e563bda8bccf77c6a95a1de0f62eb5c"
+    },
+    {
+      "name": "admitted",
+      "row_key": [
+        "aframe01",
+        756,
+        "base",
+        0.005
+      ],
+      "error": null,
+      "path": ".runtime/jobs/g3-unified-axis-20261105-001/admitted",
+      "job_id": "a0658a7347e44641bc7829db98f013f8",
+      "route": "admitted_seed",
+      "request_sha256": "9cb2205f94d545be3081c9bd362c8409abbc6231da125557949f4df0cc2a22b8"
+    }
+  ],
+  "host_export_count": 3,
+  "host_export_errors": [],
+  "counts_source": "scoped Python core call profiler",
+  "continuation_receipt": {
+    "state": "score_cache_continuation_complete",
+    "run_id": "g2-unified-seed-axis-dev-20261105-001",
+    "original_compare_command_exit_code": 1,
+    "original_compare_failure": "PermissionError: Normal RGB inference cannot read target/camera truth, staging or scores",
+    "normal_or_compare_retried": false,
+    "algorithm_calls": 0,
+    "new_scoring_calls": 0,
+    "gt_read": false,
+    "script": "scripts\\cache_g2_unified_seed_scores.py",
+    "script_sha256": "60815110b0c0c5b84410dbd8c9f259313384a8c04704c10c55a0af8b17afdb1e",
+    "expected_artifacts": {
+      "plan.json": "49c5bfaa94fa72cc26d0dde99cc24d71057141670ce56262db8f3f044905a1eb",
+      "normal.json": "c954f04f4fe6386978b7f04db08091710fc16bb085ed02ecd9cf1480a5879efb",
+      "manifest.json": "2f6efcb27cad3c1c1db1b5a4b1d294dbad62c693446ca0a6931488758ce57460",
+      "comparison.json": "a8493e6e3f1777905348f45163817c8069961a0764b3e0a15888604108634283"
+    },
+    "reference_evaluation_sha256": "b09156352b05d80aa4dbeef39ed3b560c0422675a4af29ee75197084be3b7b3f",
+    "allowed_read_paths": [
+      ".runtime\\experiments\\g2-rejected-seed-axis-dev-20261105-001\\evaluation.json",
+      ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\comparison.json",
+      ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\manifest.json",
+      ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\normal.json",
+      ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\plan.json",
+      ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\post-score-cache-001\\evaluation-cache-continuation.json",
+      ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\post-score-cache-001\\receipt.json",
+      "scripts\\cache_g2_unified_seed_scores.py"
+    ],
+    "observed_read_paths": [
+      ".runtime\\experiments\\g2-rejected-seed-axis-dev-20261105-001\\evaluation.json",
+      ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\comparison.json",
+      ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\manifest.json",
+      ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\normal.json",
+      ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\plan.json",
+      "scripts\\cache_g2_unified_seed_scores.py"
+    ],
+    "output": ".runtime\\experiments\\g2-unified-seed-axis-dev-20261105-001\\post-score-cache-001\\evaluation-cache-continuation.json",
+    "output_sha256": "e3219657ae4bbcafa0c52e02209da7bdecdb0651d9d73f1e477ad4061cd236f8",
+    "cached_common_scores": 96,
+    "cached_native_scores": 96,
+    "elapsed_seconds": 3.0524530000002414
+  },
+  "limitations": [
+    "This is exact reproduction of the already validated algorithms, not a new quality gain or an independent test.",
+    "Normal timing includes scoped Python profiling and three host input serializations; no unprofiled run was made and no speed-improvement conclusion is drawn.",
+    "Original compare command exited1 because the inherited RGB audit guard also blocked score-cache reading after its96 exact matches had been saved; this failure remains immutable.",
+    "Score copies exist only under post-score-cache-001 with an independent source-hashed continuation receipt; they do not make the original compare command successful.",
+    "Inherited historical Chair504 clean-recall deficits remain4. Aframe504 baseline/boundary4 rows remain P1,R~.33 vs historical P<1,R1; native benefit is not repaired."
+  ],
+  "reporting_only": true
+}

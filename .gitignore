@@ -5,6 +5,8 @@
 /models/
 /.local/
 /.runtime/
+/.validation/
+/application_materials/
 .env
 .env.*
 !.env.example

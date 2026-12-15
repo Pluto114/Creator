@@ -1,0 +1,210 @@
+{
+  "schema": "creator-acceptance-catalog-1",
+  "run_id": "g2-limited-synthetic-acceptance-20261110-001",
+  "entries": [
+    {
+      "id": "coatstand01-504-rep00-fine-common-vs-base",
+      "label": "coatstand01 / 504 / fine / common / vs base",
+      "path": "coatstand01-504-rep00-fine-common-vs-base.review.json",
+      "sha256": "3c100c3f6a2e9c10f43274b40aa51e445414e07f66b6e3e72d86a4765b4128e6"
+    },
+    {
+      "id": "coatstand01-504-rep00-fine-common-vs-parent",
+      "label": "coatstand01 / 504 / fine / common / vs parent",
+      "path": "coatstand01-504-rep00-fine-common-vs-parent.review.json",
+      "sha256": "f947974bfb81518e7b2f96bda489813dfc049d8fa1b0fdcc12c2acb05dfc8903"
+    },
+    {
+      "id": "coatstand01-504-rep00-fine-native-vs-parent",
+      "label": "coatstand01 / 504 / fine / native / vs parent",
+      "path": "coatstand01-504-rep00-fine-native-vs-parent.review.json",
+      "sha256": "b629c3ae7b9b335a64ead709dfc9087a136230e80216f5ee8b1c50f1cc8275e7"
+    },
+    {
+      "id": "coatstand01-504-rep00-fine-native-vs-ransac",
+      "label": "coatstand01 / 504 / fine / native / vs ransac",
+      "path": "coatstand01-504-rep00-fine-native-vs-ransac.review.json",
+      "sha256": "2ac73f1b3e20d5687e8136746080a1e89ec3ddf26fb0b7c00f41eca83619dd94"
+    },
+    {
+      "id": "coatstand01-504-rep00-coarse-common-vs-base",
+      "label": "coatstand01 / 504 / coarse / common / vs base",
+      "path": "coatstand01-504-rep00-coarse-common-vs-base.review.json",
+      "sha256": "71a2a060376711e024c0371b8f217750ce42294d40fb801416cff920ba8de0e8"
+    },
+    {
+      "id": "coatstand01-504-rep00-coarse-common-vs-parent",
+      "label": "coatstand01 / 504 / coarse / common / vs parent",
+      "path": "coatstand01-504-rep00-coarse-common-vs-parent.review.json",
+      "sha256": "6ac8e0255164d9f52acaa5362ce587897c19da7786fc3736630b6d2217480fb9"
+    },
+    {
+      "id": "coatstand01-504-rep00-coarse-native-vs-parent",
+      "label": "coatstand01 / 504 / coarse / native / vs parent",
+      "path": "coatstand01-504-rep00-coarse-native-vs-parent.review.json",
+      "sha256": "e3303aee1fe85f26426b7c13a2f30fda3ae347ec108a99f2fdf605f88302271e"
+    },
+    {
+      "id": "coatstand01-504-rep00-coarse-native-vs-ransac",
+      "label": "coatstand01 / 504 / coarse / native / vs ransac",
+      "path": "coatstand01-504-rep00-coarse-native-vs-ransac.review.json",
+      "sha256": "94fe2520c8f255dccf056dbfcd0947d6a04ae4571bd6ef9d1d299d9d771ed57c"
+    },
+    {
+      "id": "coatstand01-756-rep00-fine-common-vs-base",
+      "label": "coatstand01 / 756 / fine / common / vs base",
+      "path": "coatstand01-756-rep00-fine-common-vs-base.review.json",
+      "sha256": "d3d400710424481a6b7430313efb836d7e05a7b85c4d68cdb0776c16020c3b9b"
+    },
+    {
+      "id": "coatstand01-756-rep00-fine-common-vs-parent",
+      "label": "coatstand01 / 756 / fine / common / vs parent",
+      "path": "coatstand01-756-rep00-fine-common-vs-parent.review.json",
+      "sha256": "e8c59edb8b8d385de1533a7863a258415749a463d8a89201b88db42ec276f27d"
+    },
+    {
+      "id": "coatstand01-756-rep00-fine-native-vs-parent",
+      "label": "coatstand01 / 756 / fine / native / vs parent",
+      "path": "coatstand01-756-rep00-fine-native-vs-parent.review.json",
+      "sha256": "82c3db8c9d96ac827ca54023b027046e760795bc28fc9cc44362a5b517ee816d"
+    },
+    {
+      "id": "coatstand01-756-rep00-fine-native-vs-ransac",
+      "label": "coatstand01 / 756 / fine / native / vs ransac",
+      "path": "coatstand01-756-rep00-fine-native-vs-ransac.review.json",
+      "sha256": "b405eeab7c4153401195146c1eff694e36fa587f12537851eb09900293f3373a"
+    },
+    {
+      "id": "coatstand01-756-rep00-coarse-common-vs-base",
+      "label": "coatstand01 / 756 / coarse / common / vs base",
+      "path": "coatstand01-756-rep00-coarse-common-vs-base.review.json",
+      "sha256": "3ad5f034c34154d750fe6c68883476cd6a17447cb426757279f17fe1a3f5c22d"
+    },
+    {
+      "id": "coatstand01-756-rep00-coarse-common-vs-parent",
+      "label": "coatstand01 / 756 / coarse / common / vs parent",
+      "path": "coatstand01-756-rep00-coarse-common-vs-parent.review.json",
+      "sha256": "f4c1cdef3dd4876a22cdc52ce5729798b66be64276f477453418d108fa554422"
+    },
+    {
+      "id": "coatstand01-756-rep00-coarse-native-vs-parent",
+      "label": "coatstand01 / 756 / coarse / native / vs parent",
+      "path": "coatstand01-756-rep00-coarse-native-vs-parent.review.json",
+      "sha256": "8b04fff49fc787fe608664b0edafaf33826095dc9a85ed3a4363e369dcabf283"
+    },
+    {
+      "id": "coatstand01-756-rep00-coarse-native-vs-ransac",
+      "label": "coatstand01 / 756 / coarse / native / vs ransac",
+      "path": "coatstand01-756-rep00-coarse-native-vs-ransac.review.json",
+      "sha256": "7a46200b798cc62c07d6d18708277d73ecbc88bc3e6d88c4a680876b4252de08"
+    },
+    {
+      "id": "plantstand01-504-rep00-fine-common-vs-base",
+      "label": "plantstand01 / 504 / fine / common / vs base",
+      "path": "plantstand01-504-rep00-fine-common-vs-base.review.json",
+      "sha256": "29f251e0a7d338173ce74a6f66b0423b1fcb9b1e790061d72755b6751a8930e8"
+    },
+    {
+      "id": "plantstand01-504-rep00-fine-common-vs-parent",
+      "label": "plantstand01 / 504 / fine / common / vs parent",
+      "path": "plantstand01-504-rep00-fine-common-vs-parent.review.json",
+      "sha256": "403d5ae9738f029a82bcec979e2be6d1137f1904fca799b5a31f588d15de2bc1"
+    },
+    {
+      "id": "plantstand01-504-rep00-fine-native-vs-parent",
+      "label": "plantstand01 / 504 / fine / native / vs parent",
+      "path": "plantstand01-504-rep00-fine-native-vs-parent.review.json",
+      "sha256": "cb08771996c4a5f93cf74204f628a24b92ae47a202b63f051c00ada3c186bfab"
+    },
+    {
+      "id": "plantstand01-504-rep00-fine-native-vs-ransac",
+      "label": "plantstand01 / 504 / fine / native / vs ransac",
+      "path": "plantstand01-504-rep00-fine-native-vs-ransac.review.json",
+      "sha256": "e06766558f46b66c42d4ab4f2bb340279bfa0fbef73df86251df69c46515926b"
+    },
+    {
+      "id": "plantstand01-504-rep00-coarse-common-vs-base",
+      "label": "plantstand01 / 504 / coarse / common / vs base",
+      "path": "plantstand01-504-rep00-coarse-common-vs-base.review.json",
+      "sha256": "1188cd45e52346fbd8724e0d33f6c453e0ad5ba3d4438825cee041afeca4ea9c"
+    },
+    {
+      "id": "plantstand01-504-rep00-coarse-common-vs-parent",
+      "label": "plantstand01 / 504 / coarse / common / vs parent",
+      "path": "plantstand01-504-rep00-coarse-common-vs-parent.review.json",
+      "sha256": "e31eade0bc4b9d4c9db2db2b6bc30975c4958801109f303a9f0761818663ef1e"
+    },
+    {
+      "id": "plantstand01-504-rep00-coarse-native-vs-parent",
+      "label": "plantstand01 / 504 / coarse / native / vs parent",
+      "path": "plantstand01-504-rep00-coarse-native-vs-parent.review.json",
+      "sha256": "7a10a874a31f089adef5cae28cdd1c9894eef534d3a4699e6c95d3752377635f"
+    },
+    {
+      "id": "plantstand01-504-rep00-coarse-native-vs-ransac",
+      "label": "plantstand01 / 504 / coarse / native / vs ransac",
+      "path": "plantstand01-504-rep00-coarse-native-vs-ransac.review.json",
+      "sha256": "d90f7e2d438c7ad26cdddae807f0ec825069593dd8708b77f5cb30fd5ccc1e7b"
+    },
+    {
+      "id": "plantstand01-756-rep00-fine-common-vs-base",
+      "label": "plantstand01 / 756 / fine / common / vs base",
+      "path": "plantstand01-756-rep00-fine-common-vs-base.review.json",
+      "sha256": "4f6f3e3bda482bc78636429cabda80724d48143b12153790765f358201060e2b"
+    },
+    {
+      "id": "plantstand01-756-rep00-fine-common-vs-parent",
+      "label": "plantstand01 / 756 / fine / common / vs parent",
+      "path": "plantstand01-756-rep00-fine-common-vs-parent.review.json",
+      "sha256": "5fe8a6ce54824de91d944e46fb3ef72c95c1f8d36007f83fd933a97cc87adf9a"
+    },
+    {
+      "id": "plantstand01-756-rep00-fine-native-vs-parent",
+      "label": "plantstand01 / 756 / fine / native / vs parent",
+      "path": "plantstand01-756-rep00-fine-native-vs-parent.review.json",
+      "sha256": "874d4b042a0241a50e57564220e45f071c9ea610805968f2538717471fc37d2f"
+    },
+    {
+      "id": "plantstand01-756-rep00-fine-native-vs-ransac",
+      "label": "plantstand01 / 756 / fine / native / vs ransac",
+      "path": "plantstand01-756-rep00-fine-native-vs-ransac.review.json",
+      "sha256": "fae4190c467c5ecfa07ed9b6616836efe95e0eea6705cf219bfd47e163c0cb38"
+    },
+    {
+      "id": "plantstand01-756-rep00-coarse-common-vs-base",
+      "label": "plantstand01 / 756 / coarse / common / vs base",
+      "path": "plantstand01-756-rep00-coarse-common-vs-base.review.json",
+      "sha256": "22b9b1a9c4996308eec1dc7fdfa3c0728f0613f622d808b2ff77cfae788232db"
+    },
+    {
+      "id": "plantstand01-756-rep00-coarse-common-vs-parent",
+      "label": "plantstand01 / 756 / coarse / common / vs parent",
+      "path": "plantstand01-756-rep00-coarse-common-vs-parent.review.json",
+      "sha256": "79161ccd33887efeab25973aefd7de67bc0785828172053155e45d31e659d841"
+    },
+    {
+      "id": "plantstand01-756-rep00-coarse-native-vs-parent",
+      "label": "plantstand01 / 756 / coarse / native / vs parent",
+      "path": "plantstand01-756-rep00-coarse-native-vs-parent.review.json",
+      "sha256": "edf89ced273f840364f9f31df285490ecdb90aa5622e1c715e034c6441b99c2a"
+    },
+    {
+      "id": "plantstand01-756-rep00-coarse-native-vs-ransac",
+      "label": "plantstand01 / 756 / coarse / native / vs ransac",
+      "path": "plantstand01-756-rep00-coarse-native-vs-ransac.review.json",
+      "sha256": "a891d0a3d58869f806db8357da33847c688882bb3524c3808a5e1505441995cb"
+    }
+  ],
+  "source_normal_sha256": "fcd4445442f5cd2c24cd597fd2ff324f896d02b9d0ae1dc5d26d27a457a7dcde",
+  "source_decision_sha256": "724a11e0ed15ce0450cb09094ed9ccee67d6592b5006fa67e3946c1c1b7857a7",
+  "source_evaluation_sha256": "fee4515d0b17924941a4f42c18b34204acc571282e0294254c407cf152283c2c",
+  "candidate_variant": "baseline",
+  "repeat": 0,
+  "acceptance_scope": "limited_synthetic_default_504",
+  "limitations": "Two controlled synthetic objects with public metric fixture and explicit image marks. Only the default 504 configuration falls within the signed scope; the 756 batch failed. Saved geometry only: no new inference, real-photo generalization, full-object topology, or boundary-only gain. Empty/unresolved native results are retained. Batch status is not a per-row quality claim.",
+  "geometry_source": "Normal only; evaluation contributes only sealed batch status metadata",
+  "new_model_calls": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "gt_reads": 0
+}

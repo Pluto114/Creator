@@ -1,0 +1,72 @@
+{
+  "run_id": "g2-acceptance-756-dev-20261109-001",
+  "case_ids": ["r01", "r02", "r03", "chair01", "aframe01"],
+  "repeat_ids": [0],
+  "repeats": 1,
+  "arms": ["base", "baseline", "cylinder_support", "depth_tls_single_span", "depth_ransac_single_span", "baseline_boundary"],
+  "scales": [0.0025, 0.005],
+  "model": "large",
+  "process_res": 756,
+  "process_res_method": "upper_bound_resize",
+  "expected_depth_shape_nhw": [5, 574, 756],
+  "pipeline_version": "source-aware-rgb-gap-pipeline-1",
+  "native_flow_version": "fresh-source-aware-native-pipeline-1",
+  "maximum_iterations": 32,
+  "expected_workers": 5,
+  "expected_parent_rows": 60,
+  "expected_strategy_rows": 60,
+  "expected_total_rows": 120,
+  "worker_timeout_seconds": 1800,
+  "sequential_workers": true,
+  "automatic_retry": false,
+  "inference_cache": false,
+  "historical_parent_rows_used": false,
+  "seed": 0,
+  "pythonhashseed": "0",
+  "normal_gt_or_score_reads": false,
+  "evaluate_only_after_complete_normal_inventory": true,
+  "protocol_path": "docs/experiments/2026-11-09-g2-acceptance-756-protocol.md",
+  "additional_frozen_sources": [
+    "scripts/run_g2_acceptance_replay_v2.py",
+    "scripts/run_g2_acceptance_replay.py",
+    "scripts/evaluate_g2_acceptance_replay.py",
+    "scripts/evaluate_g2_acceptance_756.py",
+    "tests/test_g2_acceptance_756_runner.py",
+    "tests/test_g2_acceptance_756_quality.py",
+    "tests/test_g2_acceptance_quality.py",
+    "tests/test_g2_acceptance_repeatability.py",
+    "tests/test_g2_acceptance_source_inventory.py",
+    "experiments/src/creator_eval/g2_acceptance_repeatability.py",
+    "configs/g2_acceptance_replay_v2.json",
+    "docs/experiments/2026-11-09-g2-acceptance-replay-protocol.md",
+    "docs/experiments/2026-11-09-g2-acceptance-replay-v2-addendum.md"
+  ],
+  "comparison_tolerance": 0,
+  "quality_delta_epsilon": 1e-12,
+  "quality_gate_source": "Unchanged 20261109 paired development gate, evaluated once for complete 756 repeat 0; cross-resolution outcomes are separate diagnostics",
+  "quality_gate": "Complete execution and scoring; strategy common output loses no clean recovery and adds no false/gap length against same-batch base/TLS/RANSAC, baseline or boundary has a recovery gain over base; strategy preserves same-arm parent clean recovery and false/gap length in common and applicable native. Native controls and boundary-specific gain reported separately.",
+  "baseline_504": {
+    "run_id": "g2-acceptance-replay-dev-20261109-002",
+    "repeat": 0,
+    "plan": {
+      "path": ".runtime/experiments/g2-acceptance-replay-dev-20261109-002/plan.json",
+      "sha256": "98702a7ea3dedf970ccb39672bfc935c8aa8f272ad4d4ebcd00f2a4874167a7a"
+    },
+    "normal": {
+      "path": ".runtime/experiments/g2-acceptance-replay-dev-20261109-002/normal.json",
+      "sha256": "e6b60146095239062c35ccad433b837fb24501b0b3aec79308fdda75c752fd9c"
+    },
+    "evaluation": {
+      "path": ".runtime/experiments/g2-acceptance-replay-dev-20261109-002/evaluation.json",
+      "sha256": "c6d5a711b6c1122187a761146af50e6e13711dacb88468e0c42166625667407a"
+    }
+  },
+  "cross_resolution_policy": "Preselected 504 repeat0 only. Preserve same-arm parent/strategy and 756 base/TLS/RANSAC versus 504 strategy comparisons. Recovery coverage requires available metrics, recovery no lower and false/gap length no greater under existing epsilon; segment count, boundary matching, endpoints and length remain separate and cannot be called dominated from recovery coverage alone.",
+  "scope": "Five seen synthetic cases, same 25 original 640x480 RGB and 30 existing interior marks; one fresh LARGE756 batch. Processing upsampling adds no capture information. No repeatability, independent confirmation or full G2 claim.",
+  "independent_capture": false,
+  "blind_evaluation": false,
+  "independent_confirmation": false,
+  "stable_promotion_allowed": false,
+  "physical_source_exclusion_claimed": false,
+  "source_inventory_revision": "exact_torch_classes_and_ops_runtime_pseudo_module_exclusions_only"
+}

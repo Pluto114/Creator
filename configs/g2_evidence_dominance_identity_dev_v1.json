@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-evidence-dominance-identity-dev-20261029-002",
+  "source_run_id": "g2-all-assignment-identity-dev-20261029-001",
+  "source_track": "all_assignment_identity",
+  "scene_run_id": "g2-independent-scenes-v1-20261022",
+  "cases": [
+    "basket01",
+    "truss01"
+  ],
+  "resolutions": [
+    504,
+    756
+  ],
+  "arms": [
+    "base",
+    "baseline",
+    "cylinder_support",
+    "depth_tls_single_span",
+    "depth_ransac_single_span",
+    "baseline_boundary"
+  ],
+  "scales": [
+    0.0025,
+    0.005
+  ],
+  "expected_rows": 96,
+  "expected_cached_rows": 48,
+  "expected_new_track_rows": 48,
+  "method_source": ".runtime/experiments/g1-object-rgb-v1-20261006/method_config.json",
+  "identity_version": "raw-evidence-dominance-1",
+  "identity_policy": {
+    "version": "raw-evidence-dominance-1",
+    "acceptance": "one_raw_evidence_maximum_that_originally_supports_all_marks",
+    "dominance": "strict_subset_of_exact_view_row_raw_pair_tokens",
+    "equal_evidence": "keep_separate_even_if_geometry_equal",
+    "unknown_subset": "retain_unknown_audit_but_allow_coverage_by_supported_maximum",
+    "unknown_maximum": "blocks_acceptance",
+    "scope": "decision_over_supplied_finite_proposals_not_physical_identity_equivalence",
+    "per_proposal_geometry_and_mark_gates": "unchanged",
+    "geometry_changed": false,
+    "partial_geometry_merged": false,
+    "anchors_used_as_3d_correspondences": false
+  },
+  "admission_version": "measured-band-admission-1",
+  "admission_policy": {
+    "version": "measured-band-admission-1",
+    "numerical_eps_factor": 64,
+    "acceptance": "selected_actual_axis_inside_every_original_enclosing_mark_band",
+    "scope": "infinite_selected_axis_consistency_not_finite_segment_mark_coverage_or_target_identity",
+    "geometric_tolerance_px": 0.0,
+    "native_geometry_changed": false,
+    "axis_refitted": false,
+    "alternative_axis_selected": false,
+    "new_annotations": 0
+  },
+  "boundary_policy": {
+    "method": "baseline_boundary",
+    "version": "boundary-patch-1",
+    "minimum_boundary_views": 4,
+    "horizontal_boundary_padding_px": 0.0,
+    "axis_policy": "unchanged_native_baseline_axis",
+    "extent_policy": "outer_intersection_only",
+    "interior_policy": "preserve_original_components_and_gaps",
+    "base_point_suppression": false,
+    "input_context": "shared_rgb_foreground_strokes_all_admissible_same_chain_assignments"
+  },
+  "physical_policy": {
+    "curve_tolerance_m": 0.025,
+    "curve_spacing_m": 0.002,
+    "gap_endpoint_guard_m": 0.025,
+    "endpoint_numeric_relative_tolerance": 1e-10,
+    "coordinate_policy": "declared_fixture_world_m_no_alignment"
+  },
+  "planned_identity_calls": 8,
+  "planned_boundary_calls": 4,
+  "planned_context_restores": 4,
+  "maximum_new_full_readouts": 24,
+  "maximum_new_admission_calls": 24,
+  "cache_rule": "exact_native_segment_equality_with_same_snapshot_context_and_policies",
+  "single_changed_factor": "Apply strict raw-evidence-token subset dominance to the existing complete finite proposals; keep each proposal finite/LOO/cylinder/mark gates unchanged, while changing the final identity selection rule",
+  "proposal_scope": "Reuse all 186 saved finite proposals from all-assignment parent, including geometric rejections; retain original cap8 triple/nearest-match candidate source limits",
+  "finite_build_policy": "Load the eight complete parent proposal bundles with frozen hashes; zero association, cylinder selection, bundle building or finite fitting in this run",
+  "reader_policy": "Restore original safe context without search; always apply original boundary to new baseline; same native segment bytes/numbers reuse exact parent graph, otherwise unchanged full reader then mark admission",
+  "failure_policy": "Keep 48 parent rows plus all 48 intervention rows; explicit native/reader errors remain unavailable, while rejected or unresolved native outputs are complete empty abstentions with original source states",
+  "cost_policy": {
+    "automatic_retry": false,
+    "new_annotations": 0,
+    "new_da3_calls": 0,
+    "new_rgb_calibrations": 0,
+    "new_image_pool_searches": 0,
+    "new_association_searches": 0,
+    "new_context_searches": 0,
+    "new_tls_ransac_refits": 0,
+    "new_cylinder_selections": 0,
+    "new_finite_proposal_builds": 0
+  },
+  "evaluation_policy": "Independent evaluation only after all normal rows and manifest are written; original 25 mm curve tolerance and 2 mm sampling, no previous evaluation input",
+  "development_run": true,
+  "independent_confirmation": false,
+  "blind_evaluation": false,
+  "expected_cached_bundle_count": 8,
+  "expected_cached_finite_proposals": 186,
+  "cache_policy": "Copy exactly 48 all_assignment_identity normal rows as controls, bind original raw/camera/method/anchors and every reused finite bundle, retain native errors and all cases",
+  "research_scope": "Strict raw-token subset dominance is a decision policy over supplied finite proposals, not proof of physical rod equivalence; equal evidence and conflicting raw pairs are never collapsed",
+  "identity_rule_changed": true,
+  "per_proposal_finite_and_mark_gates_unchanged": true
+}

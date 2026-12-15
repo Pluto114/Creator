@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-compatible-evidence-identity-dev-20261030-001",
+  "identity_version": "compatible-view-extension-1",
+  "stress_source_run_id": "g2-evidence-dominance-stress-20261029-003",
+  "real_source_run_id": "g2-evidence-dominance-identity-dev-20261029-002",
+  "stress_new_native_rows": 16,
+  "stress_cached_native_rows": 32,
+  "real_new_track_rows": 48,
+  "real_cached_rows": 48,
+  "planned_selector_calls": 24,
+  "new_finite_builds": 0,
+  "new_association_searches": 0,
+  "new_da3_calls": 0,
+  "physical_deepseek_calls": 0,
+  "automatic_retry": false,
+  "independent_confirmation": false,
+  "scope": "previously_seen_candidate_interface_stress_then_previously_seen_synthetic_RGB_object_cached_bundles",
+  "stress_gate": "zero_execution_or_scoring_errors_and_zero_new_false_acceptances_or_positive_guarded_gap_increment_vs_strict_and_both_stress01_positive_controls_accepted",
+  "real_cache": "exact_native_geometry_and_existing_snapshot_context_reader_policy; score_only_changed_outputs",
+  "failure_policy": "retain_every_declared_row_and_error; stop_real_stage_if_stress_gate_fails; no_threshold_sweep"
+}

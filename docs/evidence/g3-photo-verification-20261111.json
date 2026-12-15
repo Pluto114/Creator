@@ -1,0 +1,55 @@
+{
+  "schema": "creator-public-photo-verification-1",
+  "date": "2026-11-11",
+  "addon_version": "0.3.0",
+  "blender": "5.2.3 LTS",
+  "passed": true,
+  "scope": "Existing synthetic RGB integration replay; full calibrated-photo task, history and cancellation",
+  "input_conditions": {
+    "rgb_frames": 5,
+    "size_wh": [
+      640,
+      480
+    ],
+    "public_fixture_cad_required": true,
+    "marked_views": 2,
+    "marks_per_marked_view": 3,
+    "model": "DA3-LARGE-1.1",
+    "process_res": 504
+  },
+  "completed_fresh_photo_runs": 1,
+  "rows": 24,
+  "failed_rows": 0,
+  "gate_status": "UNASSESSED",
+  "checks": [
+    "fresh_photo_compute_then_explicit_bound_import_and_comparison",
+    "save_reopen_retains_geometry_but_requires_explicit_history_recovery_and_import",
+    "real_running_photo_worker_cancelled_not_importable_or_restorable",
+    "host_submit_poll_small_metadata_only_and_no_core_dependencies"
+  ],
+  "cancellation": {
+    "status": "covered",
+    "importable": false,
+    "restorable": false
+  },
+  "full_verification_elapsed_seconds": 231.8532755000001,
+  "timing_scope": "Outer isolated host verification; not model-only or algorithm-only latency",
+  "gt_read": false,
+  "quality_score_calls": 0,
+  "manual_ui_validation": false,
+  "second_machine_validation": false,
+  "zip_sha256": "ffeeea8669bf3b10a5b7919371d03949d12a5f9b498821b2d5e2a2c121c1e656",
+  "result_sha256": "e99bf5000e9a8b16ef8a15128eb461c439e25d806e08f292ff53beb8c158ca14",
+  "sources": [
+    {
+      "path": ".runtime/work-logs/20261111-g3-photo-blender-001.json",
+      "sha256": "c63c17f004109c9db5994ed3bbfd04e1a6148b8a0a713fec4a8796e5fe2797ad"
+    },
+    {
+      "path": ".runtime/work-logs/20261111-g3-photo-summary-001.json",
+      "sha256": "8f1c4af8e24546621d9d9502d2070bf5c3a67604851f1aee0962f5fa938e3a60"
+    }
+  ],
+  "quality_claim": "Integration replay of previously seen synthetic input; no new accuracy acceptance or real-photo generalization claim",
+  "public_release_uploaded_this_session": false
+}

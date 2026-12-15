@@ -1,0 +1,777 @@
+{
+  "run_id": "g2-rejected-seed-axis-dev-20261105-001",
+  "identity": {
+    "run_id": "g2-rejected-seed-axis-dev-20261105-001",
+    "run_path": "D:\\Creator-newage\\.runtime\\experiments\\g2-rejected-seed-axis-dev-20261105-001",
+    "artifacts_sha256": {
+      "plan.json": "22cb43497e7ca2ec820a900060d4b2b582df0eb6745394e797900f6925eca66a",
+      "normal.json": "44c88e7c4040a0051a1ee8c31d3085130cae834d9ce2725d2758ea48efe66dcb",
+      "evaluation.json": "b09156352b05d80aa4dbeef39ed3b560c0422675a4af29ee75197084be3b7b3f",
+      "manifest.json": "6615e327fb03161f89d4f127eaa7ff67ab3f9088730bd24ee4f1600c303a5825"
+    },
+    "source_runs": {
+      "current": {
+        "current_run_id": "g2-live-seed-axis-dev-20261105-002",
+        "current_plan_sha256": "1574223eabdf8060d1bcf8f20f964193cf8b54a4fcefd7a60f267e2a81fa4f00",
+        "current_normal_sha256": "a3f5b129687a2dbbeff4b48b7e3b959aaae64ab0164df5b7c61519a8d17d3999",
+        "current_evaluation_sha256": "1f053c78ff01dc6808495af7c45a8c7d323a4bd0b4a4c413c306b66976b2fdf9"
+      },
+      "quantized": {
+        "quantized_run_id": "g2-quantized-band-admission-dev-20261101-001",
+        "quantized_plan_sha256": "e54c77ed406988e84aed85fde205b413a0a99a980664773ce9d730e46032eeee",
+        "quantized_normal_sha256": "e1f3d5dc45b43f28eaaf62f81d57c80cbb994f3b470085592799e3e3fc29940d"
+      },
+      "historical": {
+        "historical_run_id": "g2-resolution-dev-20261018-002",
+        "historical_normal_sha256": "146deefc4ad354de7c83154a0837462220eac29ad7537437af5757a951aac834",
+        "historical_evaluation_container": "g2-compatible-legacy-regression-20261030-002",
+        "historical_evaluation_sha256": "573ca7741274964cff27d44da8ede399b85353851e518b9c0d02d941f01a604e"
+      }
+    },
+    "selected_source_sha256": {
+      "scripts/run_g2_rejected_seed_axis.py": "0f898072b736686a94c6ea6f3f25bf450c6f64ed38560e5e2109d38ec9e81a9a",
+      "experiments/src/creator_eval/rejected_seed_axis.py": "ab006e2db1fc656481e30848a616fdf9ffe2929a96075002823078d2c691dd71",
+      "tests/test_g2_rejected_seed_axis.py": "48910deb263a0c946b8629954739762ceb7dec0a92f05dc22472756b92fa2740",
+      "scripts/g2_selected_seed_replay.py": "4b309d555dd2e6e54052aaba4ae768ac6edfcf2b3cd7ca916261fedfb98eb1fe",
+      "scripts/run_g2_seed_anchored_axis.py": "086d659f4e8a880d9298d2bd5f65c49e651677c9f1cc7be8c1beebd926766f35",
+      "experiments/src/creator_eval/seed_anchored_axis.py": "5c4a445e28b0b868dec2840b22fe341a51808a2d9d667d0a8e9f4aa0f0fc5487",
+      "experiments/src/creator_eval/rgb_quantized_band_admission.py": "42930cc751e77666db52877c45a18f2a954a7212a9a05fa41963252d4d365049"
+    },
+    "source_snapshot_files": 165,
+    "direct_input_files": 16,
+    "direct_input_sha256": {
+      ".runtime/experiments/g1-end-to-end-20261013-001/repeat-0/aframe01/rgb.json": "0828c08d99ab0dffd2a643cfd9cfdb5336b631b3fd007f8addc85303c369a7a9",
+      ".runtime/experiments/g1-end-to-end-20261013-001/repeat-0/aframe01/rods.json": "6c39d10b5c4c3e145d94c9687c239bea8ba57564fefcb46241386e64dcad7cb3",
+      ".runtime/experiments/g1-stable-replay-20261017-001/repeat-0/aframe01/bundle/base/manifest.json": "f4d0095a1e58a90b984b1e116dff79dc3dfd0908b1a1f2366b4eef31a7e6180b",
+      ".runtime/experiments/g1-stable-replay-20261017-001/repeat-0/aframe01/bundle/base/point_ids.npy": "d9c7c5ba2aa86420cb8193408905a4e265fe2f79933dc8fdf065f9bbef90499b",
+      ".runtime/experiments/g1-stable-replay-20261017-001/repeat-0/aframe01/bundle/base/points.npy": "d1dfb9e20b442398e2d6d22793cff3ad7fd007a38f3762e0476f50bdf21653db",
+      ".runtime/experiments/g2-compatible-legacy-regression-20261030-002/aframe01-504/context.json": "e4951776ee67826a9f543166e450448b14cac52c1a6b233dc357215c80c80825",
+      ".runtime/experiments/g2-compatible-legacy-regression-20261030-002/plan.json": "12b6b0fd107907b43ecf9eb700ec43bcf86c7a0caefcbd8bd66d46bbea489d90",
+      ".runtime/experiments/g2-live-seed-axis-dev-20261105-002/manifest.json": "ef9d90b576008f8b26e6a9f0cafb804110bf08e54d0eb6fe69c68b9c6f8a0af4",
+      ".runtime/experiments/g2-live-seed-axis-dev-20261105-002/normal.json": "a3f5b129687a2dbbeff4b48b7e3b959aaae64ab0164df5b7c61519a8d17d3999",
+      ".runtime/experiments/g2-live-seed-axis-dev-20261105-002/plan.json": "1574223eabdf8060d1bcf8f20f964193cf8b54a4fcefd7a60f267e2a81fa4f00",
+      ".runtime/experiments/g2-quantized-band-admission-dev-20261101-001/manifest.json": "b72fd3fc64252d836db2daba796b5eb44a3f30cde5951cca7457392b8e5b5c95",
+      ".runtime/experiments/g2-quantized-band-admission-dev-20261101-001/normal.json": "e1f3d5dc45b43f28eaaf62f81d57c80cbb994f3b470085592799e3e3fc29940d",
+      ".runtime/experiments/g2-quantized-band-admission-dev-20261101-001/plan.json": "e54c77ed406988e84aed85fde205b413a0a99a980664773ce9d730e46032eeee",
+      ".runtime/experiments/g2-resolution-dev-20261018-002/normal.json": "146deefc4ad354de7c83154a0837462220eac29ad7537437af5757a951aac834",
+      "configs/g2_rejected_seed_axis_dev_v1.json": "1c3452f583d64d555f346acbb2dde931213f8aeacbf5801a272197c4b7a67646",
+      "docs/experiments/2026-11-05-g2-rejected-seed-axis-protocol.md": "c3106ca4f79251e7ad1011af7ab49b3ac20dc73d1255fa57dab90a469c7002ff"
+    },
+    "config_sha256": "1c3452f583d64d555f346acbb2dde931213f8aeacbf5801a272197c4b7a67646",
+    "protocol_sha256": "c3106ca4f79251e7ad1011af7ab49b3ac20dc73d1255fa57dab90a469c7002ff"
+  },
+  "summary": {
+    "new_rows": 96,
+    "cached_current_rows": 96,
+    "cached_quantized_rows": 96,
+    "cached_historical_rows": 48,
+    "failed_rows": 0,
+    "scoring_errors": 0,
+    "fresh_common_scoring_calls": 12,
+    "cached_common_scores": 84,
+    "cached_native_scores": 96,
+    "fresh_native_scoring_calls": 0,
+    "protection_counts": {
+      "current": {
+        "clean_recovery_loss": 0,
+        "false_length_increase": 0,
+        "guarded_gap_increase": 0,
+        "recovery_gain": 12
+      },
+      "quantized": {
+        "clean_recovery_loss": 0,
+        "false_length_increase": 0,
+        "guarded_gap_increase": 0,
+        "recovery_gain": 18
+      },
+      "historical": {
+        "clean_recovery_loss": 4,
+        "false_length_increase": 0,
+        "guarded_gap_increase": 0,
+        "recovery_gain": 9
+      }
+    },
+    "rejected_seed_status_counts": {
+      "current_row_bypassed": 84,
+      "recovered": 12
+    },
+    "development_route_passed": true,
+    "route_stopped": false,
+    "stable_promotion_blocked": true,
+    "new_model_calls": 0,
+    "new_da3_calls": 0,
+    "new_annotations": 0,
+    "new_rgb_calibrations": 0,
+    "context_search_calls": 0,
+    "native_refit_calls": 0,
+    "physical_deepseek_calls": 0,
+    "independent_test": false,
+    "full_photo_pipeline": false
+  },
+  "actual_commands": [
+    {
+      "stage": "freeze",
+      "working_directory": "D:\\Creator-newage",
+      "command": ". .\\scripts\\Enter-CreatorEnvironment.ps1\n& .\\backends\\da3\\.venv\\Scripts\\python.exe scripts\\run_g2_rejected_seed_axis.py freeze",
+      "executions": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 8.512761699999828,
+      "elapsed_scope": "persisted stage timer; excludes interpreter startup"
+    },
+    {
+      "stage": "normal",
+      "working_directory": "D:\\Creator-newage",
+      "command": ". .\\scripts\\Enter-CreatorEnvironment.ps1\n& .\\backends\\da3\\.venv\\Scripts\\python.exe scripts\\run_g2_rejected_seed_axis.py normal",
+      "executions": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 146.3002563,
+      "elapsed_scope": "persisted stage timer; excludes interpreter startup",
+      "started_at": "2026-11-05T04:20:08.913839+00:00"
+    },
+    {
+      "stage": "evaluate",
+      "working_directory": "D:\\Creator-newage",
+      "command": ". .\\scripts\\Enter-CreatorEnvironment.ps1\n& .\\backends\\da3\\.venv\\Scripts\\python.exe scripts\\run_g2_rejected_seed_axis.py evaluate",
+      "executions": 1,
+      "exit_code": 0,
+      "elapsed_seconds": 2.8574172999997245,
+      "elapsed_scope": "persisted stage timer; excludes interpreter startup",
+      "started_at": "2026-11-05T04:22:55.562737+00:00"
+    }
+  ],
+  "active_snapshot_elapsed_seconds": 142.4521351000003,
+  "normal_counts": {
+    "exact_current_row_bypasses": 84,
+    "row_member_context_restores": 1,
+    "base_snapshot_loads": 1,
+    "direct_base_support_vote_calls": 1,
+    "base_chain_mask_calls": 1,
+    "raw_frame_admission_loads": 1,
+    "eligible_rows": 12,
+    "native_curve_sample_calls": 12,
+    "curve_chain_mask_calls": 12,
+    "bound_assignment_grouping_calls": 12,
+    "local_pool_chain_mask_calls": 6,
+    "original_expansion_replays": 6,
+    "historical_seed_tls_calls": 6,
+    "saved_seed_actual_loads": 6,
+    "recover_graph_calls": 12,
+    "parent_admission_checks": 12,
+    "seed_axis_fit_calls": 12,
+    "rgb_clip_calls": 12,
+    "candidate_admission_calls": 12,
+    "bridge_calls": 12,
+    "seed_recovery_cache_hits": 6,
+    "local_context_cache_hits": 6,
+    "failed_rows": 0
+  },
+  "core_counts_source": "executed core receipt counters",
+  "historical_tls_counts_source": "replay Python call profiler",
+  "eligible_row_metrics": [
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "base",
+        0.0025
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 1.0,
+        "recovery": 0.33131801692865787,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 5,
+        "boundary_max_error_m": null
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33131801692865787,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 5,
+        "boundary_max_error_m": null
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": true
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "base",
+        0.005
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 1.0,
+        "recovery": 0.33736396614268443,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 1.1191423839857364
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33857315598548976,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 1.1178165830917315
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": true
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "depth_tls_single_span",
+        0.0025
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 1.0,
+        "recovery": 0.33131801692865787,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 5,
+        "boundary_max_error_m": null
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33131801692865787,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 5,
+        "boundary_max_error_m": null
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": true
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "depth_tls_single_span",
+        0.005
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 1.0,
+        "recovery": 0.33736396614268443,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 1.1191423839857364
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33857315598548976,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 1.1178165830917315
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": true
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "depth_ransac_single_span",
+        0.0025
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 1.0,
+        "recovery": 0.33131801692865787,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 5,
+        "boundary_max_error_m": null
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33131801692865787,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 5,
+        "boundary_max_error_m": null
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": true
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "depth_ransac_single_span",
+        0.005
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 1.0,
+        "recovery": 0.33736396614268443,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 1.1191423839857364
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33857315598548976,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 1.1178165830917315
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": true
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "baseline",
+        0.0025
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 0.9800000000000001,
+        "recovery": 1.0,
+        "false_length_m": 0.03399984511462681,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 0.05853164572688046
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33131801692865787,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 5,
+        "boundary_max_error_m": null
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": false
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "baseline",
+        0.005
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 0.9800000000000001,
+        "recovery": 1.0,
+        "false_length_m": 0.03399988255667357,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 0.05853971989630561
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33857315598548976,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 1.1178165830917315
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": false
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "cylinder_support",
+        0.0025
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 1.0,
+        "recovery": 0.33131801692865787,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 5,
+        "boundary_max_error_m": null
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33131801692865787,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 5,
+        "boundary_max_error_m": null
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": true
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "cylinder_support",
+        0.005
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 1.0,
+        "recovery": 0.33736396614268443,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 1.1191423839857364
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33857315598548976,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 1.1178165830917315
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": true
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "baseline_boundary",
+        0.0025
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 0.9869668246445498,
+        "recovery": 1.0,
+        "false_length_m": 0.02199773776943577,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 0.04645096146540047
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33131801692865787,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 5,
+        "boundary_max_error_m": null
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": false
+    },
+    {
+      "row_key": [
+        "aframe01",
+        504,
+        "baseline_boundary",
+        0.005
+      ],
+      "status": "recovered",
+      "current": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "quantized": {
+        "precision": null,
+        "recovery": 0.0,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 0,
+        "boundary_max_error_m": null
+      },
+      "historical": {
+        "precision": 0.9869668246445498,
+        "recovery": 1.0,
+        "false_length_m": 0.021997722088796887,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 0.04649199565958309
+      },
+      "new": {
+        "precision": 1.0,
+        "recovery": 0.33857315598548976,
+        "false_length_m": 0.0,
+        "guarded_gap_false_length_m": 0,
+        "components": 1,
+        "boundary_max_error_m": 1.1178165830917315
+      },
+      "historical_native_state": "complete",
+      "current_native_state": "complete",
+      "historical_old_clean": false
+    }
+  ],
+  "remaining_historical_clean_debt": [
+    {
+      "case_id": "chair01",
+      "process_res": 504,
+      "variant": "baseline",
+      "fraction": 0.0025,
+      "old_clean_common": true,
+      "recovery_delta": -0.03870967741935483,
+      "false_predicted_length_delta_m": 0.0,
+      "guarded_gap_false_length_delta_m": 0,
+      "clean_recovery_regression": true,
+      "false_length_increase": false,
+      "guarded_gap_increase": false,
+      "cohort": "legacy"
+    },
+    {
+      "case_id": "chair01",
+      "process_res": 504,
+      "variant": "baseline",
+      "fraction": 0.005,
+      "old_clean_common": true,
+      "recovery_delta": -0.01806451612903226,
+      "false_predicted_length_delta_m": 0.0,
+      "guarded_gap_false_length_delta_m": 0,
+      "clean_recovery_regression": true,
+      "false_length_increase": false,
+      "guarded_gap_increase": false,
+      "cohort": "legacy"
+    },
+    {
+      "case_id": "chair01",
+      "process_res": 504,
+      "variant": "baseline_boundary",
+      "fraction": 0.0025,
+      "old_clean_common": true,
+      "recovery_delta": -0.03870967741935483,
+      "false_predicted_length_delta_m": 0.0,
+      "guarded_gap_false_length_delta_m": 0,
+      "clean_recovery_regression": true,
+      "false_length_increase": false,
+      "guarded_gap_increase": false,
+      "cohort": "legacy"
+    },
+    {
+      "case_id": "chair01",
+      "process_res": 504,
+      "variant": "baseline_boundary",
+      "fraction": 0.005,
+      "old_clean_common": true,
+      "recovery_delta": -0.01806451612903226,
+      "false_predicted_length_delta_m": 0.0,
+      "guarded_gap_false_length_delta_m": 0,
+      "clean_recovery_regression": true,
+      "false_length_increase": false,
+      "guarded_gap_increase": false,
+      "cohort": "legacy"
+    }
+  ],
+  "unchanged_rows_audit": {
+    "outside_scope_rows": 84,
+    "exact_full_current_row_matches": 84,
+    "mismatches": 0,
+    "scope": "entire normal row including graph/native/provenance; not only geometry",
+    "evidence": "Post-evaluation read-only dictionary equality audit already completed before this export",
+    "normal_sha256": "44c88e7c4040a0051a1ee8c31d3085130cae834d9ce2725d2758ea48efe66dcb",
+    "current_normal_sha256": "a3f5b129687a2dbbeff4b48b7e3b959aaae64ab0164df5b7c61519a8d17d3999",
+    "eligible_rows": 12,
+    "normal_gt_read": false
+  },
+  "limitations": [
+    "Aframe504 baseline/baseline_boundary 的4行历史 P<1、R=1；本轮变为 P=1、R约0.33。这是消除误预测后的局部恢复，不能声称原生收益已修好或整个物体恢复；native输出没有改变。",
+    "Stage-only 96 known development rows; not original 50-photo pipeline or independent test.",
+    "Stable promotion remains blocked by four Chair504 baseline/baseline_boundary historical clean-recall deficits."
+  ],
+  "reporting_only_export": true,
+  "new_algorithm_executions_during_export": 0,
+  "new_scoring_calls_during_export": 0
+}

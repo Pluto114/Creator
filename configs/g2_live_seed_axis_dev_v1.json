@@ -1,0 +1,16 @@
+{
+  "run_id": "g2-live-seed-axis-dev-20261105-002",
+  "method_version": "live-seed-axis-1",
+  "parent_run_id": "g2-quantized-band-admission-dev-20261101-001",
+  "reference_run_id": "g2-seed-axis-selection-dev-20261104-004",
+  "reference_normal_sha256": "c2b8fa5dee9beee70f884205ea44f8c6013450ca6deeb6a312e1ce8942810f3f",
+  "reference_evaluation_sha256": "977fd81c954c8932fa0cd6453b5097b0fdc94f5828c199c03e10acbd6a6001b1",
+  "expected_rows": 96,
+  "fresh_seed_candidate_outputs": true,
+  "new_model_calls": 0,
+  "new_scores": 0,
+  "pass_condition": "All 96 full graphs (without new live receipt) and native fields exactly equal frozen reference",
+  "on_difference": "Keep failure; do not inherit metrics, tune or retry this run",
+  "independent_test": false,
+  "full_photo_pipeline": false
+}

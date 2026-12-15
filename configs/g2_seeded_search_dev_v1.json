@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-seeded-search-dev-20261023-001",
+  "source_run_id": "g2-independent-objects-20261022-001",
+  "scene_run_id": "g2-independent-scenes-v1-20261022",
+  "cases": ["basket01", "truss01"],
+  "resolutions": [504, 756],
+  "arms": ["base", "baseline", "cylinder_support", "depth_tls_single_span", "depth_ransac_single_span", "baseline_boundary"],
+  "scales": [0.0025, 0.005],
+  "expected_rows": 96,
+  "expected_cached_rows": 48,
+  "expected_fresh_rows": 48,
+  "planned_new_da3_calls": 0,
+  "worker_timeout_seconds": 900,
+  "context_builder": "creator_eval.rgb_stroke_seeded_chain_support:build_context",
+  "proposal_version": "stroke-seeded-pair-1",
+  "seeded_policy": {
+    "reprojection_threshold_px": 1.5,
+    "row_inlier_distance_px": 1.2,
+    "minimum_chain_views": 4,
+    "minimum_plane_sine": 0.05,
+    "maximum_pairs": 500000,
+    "maximum_chains": 100000,
+    "batch_size": 512
+  },
+  "physical_policy": {
+    "curve_tolerance_m": 0.025,
+    "curve_spacing_m": 0.002,
+    "gap_endpoint_guard_m": 0.025,
+    "endpoint_numeric_relative_tolerance": 1e-10,
+    "coordinate_policy": "declared_fixture_world_m_no_alignment"
+  },
+  "development_run": true,
+  "independent_confirmation": false,
+  "single_changed_factor": "Proposal seed family: cross-marked-view image-line pairs whose each line supports all existing marks in its own view",
+  "preserves_all_original_pair_solutions": false,
+  "unchanged": ["RGB pools and observations", "anchors", "cached predictions/base/native fits", "full-pool proposal matching", "common reader", "boundary refinement policy", "physical scoring"],
+  "cost_policy": {"automatic_retry": false, "new_annotations": 0, "new_rgb_calibrations": 0, "new_da3_calls": 0, "new_native_fits": 0, "planned_contexts": 4, "planned_boundary_refinements": 4, "planned_common_readouts": 48},
+  "failure_policy": "Preserve all96 rows; old24 errors stay errors; each new failed or unmeasurable row stays unavailable, never replaced by a better old result",
+  "stop_policy": "Stop if core counterexamples fail; otherwise one full fixed batch and report all outcomes. No threshold sweep or automatic acceptance."
+}

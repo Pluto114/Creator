@@ -1,0 +1,27 @@
+{
+  "schema": "creator-release-gate-1",
+  "version": "0.4.0",
+  "source": {
+    "manifest": {"path": "source-review.manifest.json", "sha256": null, "bytes": null},
+    "source_id": null
+  },
+  "artifacts": [
+    {"role": "addon", "file": {"path": "creator_recon-0.4.0.zip", "sha256": "8a2fdd7cd9773c171461c9b4bd4fa38a5d9a08fbcba2f513d73b4f2664682b0b", "bytes": 69060}},
+    {"role": "reproduction", "file": {"path": "reproduction-inputs.zip", "sha256": "15c5aec3b3835cc5605d9440fb22007cc217fb498b724ba17d306bbe7ef5f0d6", "bytes": 2312200}}
+  ],
+  "documents": {
+    "release_notes": {"path": "notes/RELEASE-CANDIDATE-0.4.0.md", "sha256": null, "bytes": null},
+    "known_limitations": {"path": "notes/RELEASE-CANDIDATE-0.4.0.md", "sha256": null, "bytes": null}
+  },
+  "local_ci": {"path": "ci-checks/receipt.json", "sha256": null, "bytes": null},
+  "publication": {
+    "status": "deferred",
+    "owner_decision": "Keep own code unlicensed and complete local trial; do not publish",
+    "target": {"repository": "https://github.com/Pluto114/Creator", "commit": null, "tag": "v0.4.0"},
+    "licenses": {"status": "pending", "evidence": null},
+    "human_ux": {"status": "pending", "evidence": null},
+    "second_machine": {"status": "pending", "evidence": null},
+    "target_ci": {"status": "pending", "evidence": null},
+    "authorization": {"status": "pending", "evidence": null}
+  }
+}

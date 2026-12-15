@@ -1,0 +1,43 @@
+{
+  "schema": "creator-acceptance-review-1",
+  "run_id": "g2-limited-synthetic-acceptance-20261110-001",
+  "control_label": "same-batch strategy RANSAC",
+  "coordinate_space": "saved_method_coordinates_without_display_transform",
+  "source_normal_sha256": "fcd4445442f5cd2c24cd597fd2ff324f896d02b9d0ae1dc5d26d27a457a7dcde",
+  "source_decision_sha256": "724a11e0ed15ce0450cb09094ed9ccee67d6592b5006fa67e3946c1c1b7857a7",
+  "source_evaluation_sha256": "fee4515d0b17924941a4f42c18b34204acc571282e0294254c407cf152283c2c",
+  "case_id": "coatstand01",
+  "process_res": 504,
+  "repeat": 0,
+  "fraction": 0.005,
+  "representation": "native",
+  "comparison": "ransac",
+  "acceptance_scope": "limited_synthetic_default_504",
+  "research_status": "G2_LIMITED_SYNTHETIC_RESEARCH_ONLY",
+  "gate_status": "PASSED_FIXED_BATCH",
+  "scope_applies_to_configuration": true,
+  "candidate": {
+    "state": "unresolved",
+    "segments": [],
+    "geometry_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "control": {
+    "state": "accepted_change",
+    "segments": [
+      [
+        [
+          0.005544920304635208,
+          0.01797965082538178,
+          -1.2601425795270278
+        ],
+        [
+          0.001967387860113654,
+          -0.03205510224097753,
+          1.0280517096397463
+        ]
+      ]
+    ],
+    "geometry_sha256": "792f405286e6350dbbfbbb482d657aa8c01e7a57dc152dfb3e082b8dc85c1cb3"
+  },
+  "row_key": "coatstand01 / 504 / rep-00 / baseline / 0.0050 / native / ransac"
+}

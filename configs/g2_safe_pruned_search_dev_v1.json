@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "run_id": "g2-safe-pruned-search-dev-20261024-001",
+  "source_run_id": "g2-independent-objects-20261022-001",
+  "scene_run_id": "g2-independent-scenes-v1-20261022",
+  "cases": ["basket01", "truss01"],
+  "resolutions": [504, 756],
+  "arms": ["base", "baseline", "cylinder_support", "depth_tls_single_span", "depth_ransac_single_span", "baseline_boundary"],
+  "scales": [0.0025, 0.005],
+  "expected_rows": 96,
+  "expected_cached_rows": 48,
+  "expected_fresh_rows": 48,
+  "planned_new_da3_calls": 0,
+  "worker_timeout_seconds": 900,
+  "context_builder": "creator_eval.rgb_safe_pruned_chain_support:build_context",
+  "proposal_version": "stroke-safe-pruned-pair-1",
+  "chain_policy": {
+    "reprojection_threshold_px": 1.5,
+    "row_inlier_distance_px": 1.2,
+    "minimum_chain_views": 4,
+    "minimum_plane_sine": 0.05,
+    "maximum_pairs": 500000,
+    "maximum_chains": 100000,
+    "batch_size": 512
+  },
+  "execution_policy": {
+    "maximum_enumerated_pairs": 1000000,
+    "maximum_full_match_pairs": 500000
+  },
+  "budget_semantics": {
+    "maximum_enumerated_pairs": "Limit on the complete original cross-view candidate-pair inventory before geometric enumeration; no narrowed seed family",
+    "maximum_full_match_pairs": "Limit on nondegenerate proposals surviving the necessary marked-view gate and sent to matching against every original view's full candidate pool",
+    "maximum_chains": "The unchanged 100000 cap applies to distinct signatures surviving the marked-view gate, before final stroke conditioning",
+    "original_maximum_pairs": "Original chain policy value is retained as reference; this implementation uses the two explicit execution caps instead of the original up-front pair cap"
+  },
+  "positive_chain_equivalence_when_complete": true,
+  "equivalence_reference": "Positive chains of the same original all-pair algorithm with sufficient enumeration, matching and signature budgets, after the unchanged final stroke conditioning",
+  "budget_and_audit_equivalence_claimed": false,
+  "physical_policy": {
+    "curve_tolerance_m": 0.025,
+    "curve_spacing_m": 0.002,
+    "gap_endpoint_guard_m": 0.025,
+    "endpoint_numeric_relative_tolerance": 1e-10,
+    "coordinate_policy": "declared_fixture_world_m_no_alignment"
+  },
+  "development_run": true,
+  "independent_confirmation": false,
+  "single_changed_factor": "All original pair proposals remain eligible; reject a proposal early only when a marked view has no matching line in the subset supporting every existing mark in that view",
+  "unchanged": ["RGB pools and observations", "anchors", "cached predictions/base/native fits", "full-pool matching of surviving proposals", "final stroke conditioning", "common reader", "boundary refinement policy", "physical scoring"],
+  "cost_policy": {"automatic_retry": false, "new_annotations": 0, "new_rgb_calibrations": 0, "new_da3_calls": 0, "new_native_fits": 0, "planned_contexts": 4, "planned_boundary_refinements": 4, "planned_common_readouts": 48},
+  "failure_policy": "Preserve all 96 rows; original 24 failed rows remain unavailable; new budget, worker, refinement or readout failures remain explicit and are never replaced with a better cached result",
+  "stop_policy": "Run only after required counterexamples pass, then one complete fixed batch. No threshold sweep, automatic retry, budget increase or automatic acceptance."
+}
